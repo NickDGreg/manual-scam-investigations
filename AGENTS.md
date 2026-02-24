@@ -19,6 +19,7 @@ The goal is clarity and containment, not a rigid universal template.
 
 ## Dependencies
 - Use the shared project environment (`pyproject.toml`, `uv.lock`).
+- Use `uv` from the repo virtual environment at `.venv/bin/uv` (after `uv sync`), not a globally installed `uv`.
 - Do not create per-case dependency files or per-case virtual environments.
 - If a new shared dependency is required, add it once at repo level.
 
