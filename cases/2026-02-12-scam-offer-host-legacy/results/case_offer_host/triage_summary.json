@@ -1,0 +1,52 @@
+{
+  "counts": {
+    "external_hosts": 0,
+    "external_urls": 0,
+    "internal_hosts": 2,
+    "internal_urls": 2,
+    "pages": 2
+  },
+  "generated_at_utc": "2026-02-12T09:34:25.390314+00:00",
+  "http_status_distribution": [],
+  "infrastructure": {
+    "certificate_san_domains_count": 0,
+    "certificate_san_domains_sample": [],
+    "shared_certificate_clusters": [],
+    "shared_ip_clusters": []
+  },
+  "largest_template_clusters": [],
+  "seeds": [
+    "https://a.horstai.org/?_lp=1",
+    "https://horstai.org/"
+  ],
+  "top_external_hosts": [],
+  "top_internal_hosts": [
+    [
+      "a.horstai.org",
+      1
+    ],
+    [
+      "horstai.org",
+      1
+    ]
+  ],
+  "top_query_parameters": [
+    [
+      "_lp",
+      1
+    ]
+  ],
+  "top_redirect_targets": [],
+  "variant_summary": [
+    {
+      "largest_cluster_candidates": 1,
+      "seed": "https://a.horstai.org/?_lp=1",
+      "unique_variants": 2
+    },
+    {
+      "largest_cluster_candidates": 1,
+      "seed": "https://horstai.org/",
+      "unique_variants": 1
+    }
+  ]
+}

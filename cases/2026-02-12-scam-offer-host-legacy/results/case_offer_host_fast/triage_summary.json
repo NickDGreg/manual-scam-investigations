@@ -1,0 +1,464 @@
+{
+  "counts": {
+    "external_hosts": 11,
+    "external_urls": 60,
+    "internal_hosts": 2,
+    "internal_urls": 167,
+    "pages": 20
+  },
+  "generated_at_utc": "2026-02-12T09:57:22.693193+00:00",
+  "http_status_distribution": [
+    [
+      "200",
+      12
+    ],
+    [
+      "404",
+      7
+    ],
+    [
+      "410",
+      1
+    ]
+  ],
+  "infrastructure": {
+    "certificate_san_domains_count": 174,
+    "certificate_san_domains_sample": [
+      "*.clients.google.com",
+      "*.docs.google.com",
+      "*.drive.google.com",
+      "*.facebook.com",
+      "*.facebook.net",
+      "*.fbcdn.net",
+      "*.fbsbx.com",
+      "*.fps.goog",
+      "*.gdata.youtube.com",
+      "*.gmpg.org",
+      "*.google-analytics.com",
+      "*.googleapis.com",
+      "*.gravatar.com",
+      "*.gstatic.com",
+      "*.horstai.org",
+      "*.m.facebook.com",
+      "*.messenger.com",
+      "*.metric.gstatic.com",
+      "*.photos.google.com",
+      "*.pinimg.com",
+      "*.pinterest.at",
+      "*.pinterest.be",
+      "*.pinterest.ca",
+      "*.pinterest.ch",
+      "*.pinterest.cl",
+      "*.pinterest.co",
+      "*.pinterest.co.at",
+      "*.pinterest.co.in",
+      "*.pinterest.co.kr",
+      "*.pinterest.co.nz",
+      "*.pinterest.co.uk",
+      "*.pinterest.com",
+      "*.pinterest.com.au",
+      "*.pinterest.com.bo",
+      "*.pinterest.com.ec",
+      "*.pinterest.com.mx",
+      "*.pinterest.com.pe",
+      "*.pinterest.com.py",
+      "*.pinterest.com.uy",
+      "*.pinterest.com.vn",
+      "*.pinterest.de",
+      "*.pinterest.dk",
+      "*.pinterest.ec",
+      "*.pinterest.engineering",
+      "*.pinterest.es",
+      "*.pinterest.fr",
+      "*.pinterest.hu",
+      "*.pinterest.id",
+      "*.pinterest.ie",
+      "*.pinterest.in",
+      "*.pinterest.info",
+      "*.pinterest.it",
+      "*.pinterest.jp",
+      "*.pinterest.kr",
+      "*.pinterest.mx",
+      "*.pinterest.nl",
+      "*.pinterest.nz",
+      "*.pinterest.pe",
+      "*.pinterest.ph",
+      "*.pinterest.pt",
+      "*.pinterest.se",
+      "*.pinterest.th",
+      "*.pinterest.tw",
+      "*.pinterest.uk",
+      "*.pinterest.vn",
+      "*.pinterestmail.com",
+      "*.testing.pinterest.com",
+      "*.twitter.com",
+      "*.twitterintegration.com",
+      "*.upload.google.com",
+      "*.upload.youtube.com",
+      "*.x.com",
+      "*.xx.fbcdn.net",
+      "*.xy.fbcdn.net",
+      "*.xz.fbcdn.net",
+      "*.youtube-3rd-party.com",
+      "0.w.org",
+      "1.w.org",
+      "2.w.org",
+      "analytics.app-measurement.com",
+      "app-analytics-services-att.com",
+      "app-analytics-services.com",
+      "app-measurement.com",
+      "att.app-measurement.com",
+      "bg-call-donation-alpha.goog",
+      "bg-call-donation-canary.goog",
+      "bg-call-donation-dev.goog",
+      "bg-call-donation.goog",
+      "bot-api.developers.cloudflare.com",
+      "developers.cloudflare.com",
+      "downloads.w.org",
+      "facebook.com",
+      "fps.goog",
+      "gmpg.org",
+      "google-analytics.com",
+      "googleoptimize.com",
+      "googletagmanager.com",
+      "gravatar.com",
+      "gstatic.com",
+      "horstai.org",
+      "messenger.com",
+      "pin.it",
+      "pinimg.com",
+      "pinterest.at",
+      "pinterest.be",
+      "pinterest.ca",
+      "pinterest.ch",
+      "pinterest.cl",
+      "pinterest.co",
+      "pinterest.co.at",
+      "pinterest.co.in",
+      "pinterest.co.kr",
+      "pinterest.co.nz",
+      "pinterest.co.uk",
+      "pinterest.com",
+      "pinterest.com.au",
+      "pinterest.com.bo",
+      "pinterest.com.ec",
+      "pinterest.com.mx",
+      "pinterest.com.pe"
+    ],
+    "shared_certificate_clusters": [
+      {
+        "cert_fingerprint": "c8f692eb57f2b3eb68de795e9adf23436a9a328d332c129b81d8cff0ed8e1d92",
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ]
+      }
+    ],
+    "shared_ip_clusters": [
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "104.21.11.38"
+      },
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "172.67.165.32"
+      },
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "2606:4700:3035::6815:b26"
+      },
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "2606:4700:3037::ac43:a520"
+      }
+    ]
+  },
+  "largest_template_clusters": [
+    {
+      "count": 4,
+      "text_hash": "777210ab14b167f6f8bfb09855330bbb6bfdf0749edbdfe26edb068092eecfd8",
+      "urls": [
+        "https://horstai.org/4.0.1",
+        "https://horstai.org/button",
+        "https://horstai.org/cookie-policy/\\",
+        "https://horstai.org/div"
+      ]
+    },
+    {
+      "count": 2,
+      "text_hash": "a789ff206662a4615f3936e7f9bf998b63138ebf632091aeb6c6e00fcddd98c0",
+      "urls": [
+        "https://a.horstai.org/",
+        "https://a.horstai.org/sitemap.xml"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "fd4d5c27f920f9e0b0948f6ebdf52121f0577f91de806c90cb8b0f1a681995f1",
+      "urls": [
+        "https://horstai.org/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "41abcb3cef604766b2faa779f6f6d75895396e57724692e12b059b6d84edaee7",
+      "urls": [
+        "https://horstai.org/2025"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "e27c8252658fdea0cae4607d1a09606a00b95f524ce710182712ba18cbf24e6b",
+      "urls": [
+        "https://horstai.org/about/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "e2a87d4cf4ce1421df020f94772233cd02cd97fda481e381fc7218454a9c9169",
+      "urls": [
+        "https://horstai.org/author/horstai_org/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "42df9670f1f358ad2153b6b9d3e5d77fc945c5e8ba6968540e29c1936c3f5fc0",
+      "urls": [
+        "https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "82cc49181ae930dc3e18fbd85d8a3fa75df490b0afdd0f744c64d41ec2af566e",
+      "urls": [
+        "https://horstai.org/category/articles/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "edbec7bff3c1688c0c9cc0abdf61d3da798128996a47cae9db71ad6ae902cd77",
+      "urls": [
+        "https://horstai.org/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "54e5496b89f2ddf88582043ba63de440999fe896e23c6ae4ce5055bbd25a2c90",
+      "urls": [
+        "https://horstai.org/contact/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "fd0d05a54d0a8375242ccca57abc3d8d36b1e965b1fdafd154a3faa4fa3f4a5c",
+      "urls": [
+        "https://horstai.org/cookie-policy/"
+      ]
+    }
+  ],
+  "seeds": [
+    "https://a.horstai.org/?_lp=1",
+    "https://horstai.org/"
+  ],
+  "top_external_hosts": [
+    [
+      "twitter.com",
+      15
+    ],
+    [
+      "www.facebook.com",
+      15
+    ],
+    [
+      "www.pinterest.com",
+      15
+    ],
+    [
+      "fonts.googleapis.com",
+      5
+    ],
+    [
+      "developers.cloudflare.com",
+      2
+    ],
+    [
+      "s.w.org",
+      2
+    ],
+    [
+      "www.cloudflare.com",
+      2
+    ],
+    [
+      "fonts.gstatic.com",
+      1
+    ],
+    [
+      "gmpg.org",
+      1
+    ],
+    [
+      "s.gravatar.com",
+      1
+    ],
+    [
+      "www.google-analytics.com",
+      1
+    ]
+  ],
+  "top_internal_hosts": [
+    [
+      "horstai.org",
+      163
+    ],
+    [
+      "a.horstai.org",
+      4
+    ]
+  ],
+  "top_query_parameters": [
+    [
+      "ver",
+      40
+    ],
+    [
+      "url",
+      23
+    ],
+    [
+      "text",
+      15
+    ],
+    [
+      "u",
+      15
+    ],
+    [
+      "description",
+      15
+    ],
+    [
+      "media",
+      12
+    ],
+    [
+      "p",
+      4
+    ],
+    [
+      "format",
+      4
+    ],
+    [
+      "display",
+      4
+    ],
+    [
+      "family",
+      4
+    ],
+    [
+      "_lp",
+      1
+    ],
+    [
+      "rsd",
+      1
+    ]
+  ],
+  "top_redirect_targets": [
+    [
+      "https://a.horstai.org/?_lp=1",
+      1
+    ],
+    [
+      "https://horstai.org/",
+      1
+    ],
+    [
+      "https://a.horstai.org/sitemap.xml",
+      1
+    ],
+    [
+      "https://a.horstai.org/",
+      1
+    ],
+    [
+      "https://a.horstai.org/robots.txt",
+      1
+    ],
+    [
+      "https://horstai.org/wp-content/uploads/2019/01/1920x1080-10.png",
+      1
+    ],
+    [
+      "https://horstai.org/2025/",
+      1
+    ],
+    [
+      "https://horstai.org/4.0.1",
+      1
+    ],
+    [
+      "https://horstai.org/about/",
+      1
+    ],
+    [
+      "https://horstai.org/author/horstai_org/",
+      1
+    ],
+    [
+      "https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this/",
+      1
+    ],
+    [
+      "https://horstai.org/button",
+      1
+    ],
+    [
+      "https://horstai.org/category/articles/",
+      1
+    ],
+    [
+      "https://horstai.org/cdn-cgi/l/email-protection",
+      1
+    ],
+    [
+      "https://horstai.org/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      1
+    ],
+    [
+      "https://horstai.org/comments/feed/",
+      1
+    ],
+    [
+      "https://horstai.org/contact/",
+      1
+    ],
+    [
+      "https://horstai.org/cookie-policy/",
+      1
+    ],
+    [
+      "https://horstai.org/cookie-policy/%5C",
+      1
+    ],
+    [
+      "https://horstai.org/div",
+      1
+    ]
+  ],
+  "variant_summary": []
+}

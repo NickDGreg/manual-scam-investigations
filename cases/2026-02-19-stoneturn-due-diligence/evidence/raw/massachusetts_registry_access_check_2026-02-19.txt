@@ -1,0 +1,20 @@
+Attempted URL: https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx
+Observed response (headers/body): HTTP 302 with self-redirect and loading stub.
+This prevented automated retrieval of search results from this environment.
+
+Headers/body excerpt:
+HTTP/2 302 
+cache-control: no-cache, no-store
+content-type: text/html
+content-length: 122
+x-iinfo: 14-123243958-0 0NNN RT(1771503920223 108) q(0 -1 -1 -1) r(0 -1) B13(11,2377800,0) U18
+set-cookie: visid_incap_2224066=Uh5eSzEBSnS57UW5DUA4qC8Bl2kAAAAAQUIPAAAAAACjQJxj4vA2EJ1btGoL72d7; expires=Fri, 19 Feb 2027 07:47:52 GMT; HttpOnly; path=/; Domain=.sec.state.ma.us
+set-cookie: incap_ses_237_2224066=iI8rSWbreU8ZOkf8x/5JAy8Bl2kAAAAAcejiL0FMEja9JOsDazIHYg==; path=/; Domain=.sec.state.ma.us
+location: https://corp.sec.state.ma.us/corpweb/CorpSearch/CorpSearch.aspx
+
+--- body bytes
+     122 /tmp/ma_registry_loading.out
+--- body head
+
+<HTML><HEAD><TITLE>Loading</TITLE></HEAD><BODY bgcolor="#ffffff"><H3 style="color: #ffffff">Loading</H3></BODY></HTML>
+

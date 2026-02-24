@@ -1,0 +1,764 @@
+{
+  "counts": {
+    "external_hosts": 20,
+    "external_urls": 114,
+    "internal_hosts": 2,
+    "internal_urls": 368,
+    "pages": 120
+  },
+  "generated_at_utc": "2026-02-12T09:58:12.087277+00:00",
+  "http_status_distribution": [
+    [
+      "200",
+      90
+    ],
+    [
+      "404",
+      23
+    ],
+    [
+      "403",
+      4
+    ],
+    [
+      "410",
+      1
+    ],
+    [
+      "400",
+      1
+    ],
+    [
+      "500",
+      1
+    ]
+  ],
+  "infrastructure": {
+    "certificate_san_domains_count": 283,
+    "certificate_san_domains_sample": [
+      "*.clients.google.com",
+      "*.docs.google.com",
+      "*.drive.google.com",
+      "*.facebook.com",
+      "*.facebook.net",
+      "*.fbcdn.net",
+      "*.fbsbx.com",
+      "*.fps.goog",
+      "*.ft.com",
+      "*.gdata.youtube.com",
+      "*.gmpg.org",
+      "*.google-analytics.com",
+      "*.googleapis.com",
+      "*.gravatar.com",
+      "*.gstatic.com",
+      "*.horstai.org",
+      "*.m.facebook.com",
+      "*.messenger.com",
+      "*.metric.gstatic.com",
+      "*.pencidesign.com",
+      "*.photos.google.com",
+      "*.pinimg.com",
+      "*.pinterest.at",
+      "*.pinterest.be",
+      "*.pinterest.ca",
+      "*.pinterest.ch",
+      "*.pinterest.cl",
+      "*.pinterest.co",
+      "*.pinterest.co.at",
+      "*.pinterest.co.in",
+      "*.pinterest.co.kr",
+      "*.pinterest.co.nz",
+      "*.pinterest.co.uk",
+      "*.pinterest.com",
+      "*.pinterest.com.au",
+      "*.pinterest.com.bo",
+      "*.pinterest.com.ec",
+      "*.pinterest.com.mx",
+      "*.pinterest.com.pe",
+      "*.pinterest.com.py",
+      "*.pinterest.com.uy",
+      "*.pinterest.com.vn",
+      "*.pinterest.de",
+      "*.pinterest.dk",
+      "*.pinterest.ec",
+      "*.pinterest.engineering",
+      "*.pinterest.es",
+      "*.pinterest.fr",
+      "*.pinterest.hu",
+      "*.pinterest.id",
+      "*.pinterest.ie",
+      "*.pinterest.in",
+      "*.pinterest.info",
+      "*.pinterest.it",
+      "*.pinterest.jp",
+      "*.pinterest.kr",
+      "*.pinterest.mx",
+      "*.pinterest.nl",
+      "*.pinterest.nz",
+      "*.pinterest.pe",
+      "*.pinterest.ph",
+      "*.pinterest.pt",
+      "*.pinterest.se",
+      "*.pinterest.th",
+      "*.pinterest.tw",
+      "*.pinterest.uk",
+      "*.pinterest.vn",
+      "*.pinterestmail.com",
+      "*.testing.pinterest.com",
+      "*.twitter.com",
+      "*.twitterintegration.com",
+      "*.upload.google.com",
+      "*.upload.youtube.com",
+      "*.wordpress.org",
+      "*.x.com",
+      "*.xx.fbcdn.net",
+      "*.xy.fbcdn.net",
+      "*.xz.fbcdn.net",
+      "*.youtube-3rd-party.com",
+      "0.w.org",
+      "1.w.org",
+      "2.w.org",
+      "agri-preprod.economictimes.indiatimes.com",
+      "agri.economictimes.indiatimes.com",
+      "ai-stage.etmasterclass.com",
+      "ai.etmasterclass.com",
+      "analytics.app-measurement.com",
+      "api-newscard.indiatimes.com",
+      "api-newscard.timesofindia.com",
+      "app-analytics-services-att.com",
+      "app-analytics-services.com",
+      "app-measurement.com",
+      "att.app-measurement.com",
+      "autolytics-cms.economictimes.indiatimes.com",
+      "b2b-cms.economictimes.indiatimes.com",
+      "bengali.economictimes.com",
+      "bg-call-donation-alpha.goog",
+      "bg-call-donation-canary.goog",
+      "bg-call-donation-dev.goog",
+      "bg-call-donation.goog",
+      "bollywood.indiatimes.com",
+      "bot-api.developers.cloudflare.com",
+      "builder.timesinternet.in",
+      "centralised-panel.economictimes.com",
+      "cfsummit.vconfex.com",
+      "chemicals-preprod.economictimes.indiatimes.com",
+      "chemicals.economictimes.indiatimes.com",
+      "ciosea-cms.economictimes.indiatimes.com",
+      "ciosea-stage.economictimes.indiatimes.com",
+      "ciosea.economictimes.indiatimes.com",
+      "ciosea.vconfex.com",
+      "crypto-preprod.economictimes.indiatimes.com",
+      "crypto.economictimes.indiatimes.com",
+      "denmarkdocument.timesinternet.in",
+      "developers.cloudflare.com",
+      "downloads.w.org",
+      "etagriculture.com",
+      "etchemicals.in",
+      "etcryptoworld.com",
+      "etinfra.com"
+    ],
+    "shared_certificate_clusters": [
+      {
+        "cert_fingerprint": "c8f692eb57f2b3eb68de795e9adf23436a9a328d332c129b81d8cff0ed8e1d92",
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ]
+      }
+    ],
+    "shared_ip_clusters": [
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "104.21.11.38"
+      },
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "172.67.165.32"
+      },
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "2606:4700:3035::6815:b26"
+      },
+      {
+        "hosts": [
+          "a.horstai.org",
+          "horstai.org"
+        ],
+        "ip": "2606:4700:3037::ac43:a520"
+      }
+    ]
+  },
+  "largest_template_clusters": [
+    {
+      "count": 20,
+      "text_hash": "777210ab14b167f6f8bfb09855330bbb6bfdf0749edbdfe26edb068092eecfd8",
+      "urls": [
+        "https://horstai.org/4.0.1",
+        "https://horstai.org/button",
+        "https://horstai.org/cookie-policy/\\",
+        "https://horstai.org/div",
+        "https://horstai.org/horstai.org",
+        "https://horstai.org/horstai.org/wp-admin/admin-ajax.php",
+        "https://horstai.org/horstai.org/wp-content/plugins/cookie-law-info/lite/frontend/images",
+        "https://horstai.org/horstai.org/wp-includes/js/wp-emoji-loader.min.js",
+        "https://horstai.org/horstai.org/wp-includes/js/wp-emoji-release.min.js",
+        "https://horstai.org/index.js",
+        "https://horstai.org/js",
+        "https://horstai.org/logo-1.png",
+        "https://horstai.org/s.w.org/images/core/emoji/17.0.2/72x72",
+        "https://horstai.org/s.w.org/images/core/emoji/17.0.2/svg",
+        "https://horstai.org/schema.org",
+        "https://horstai.org/search",
+        "https://horstai.org/span",
+        "https://horstai.org/uploads",
+        "https://horstai.org/v1",
+        "https://horstai.org/wp-"
+      ]
+    },
+    {
+      "count": 4,
+      "text_hash": "86d3fe3cceb782276d9d0c120ca91995df885bbc35c26c2bdb157813a9c06d18",
+      "urls": [
+        "https://horstai.org/wp-content/plugins/cookie-law-info/lite/frontend/images/",
+        "https://horstai.org/wp-content/uploads",
+        "https://horstai.org/xmlrpc.php",
+        "https://horstai.org/xmlrpc.php?rsd="
+      ]
+    },
+    {
+      "count": 3,
+      "text_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "urls": [
+        "https://horstai.org/wp-content",
+        "https://horstai.org/wp-content/plugins",
+        "https://horstai.org/wp-content/themes/soledad"
+      ]
+    },
+    {
+      "count": 2,
+      "text_hash": "a789ff206662a4615f3936e7f9bf998b63138ebf632091aeb6c6e00fcddd98c0",
+      "urls": [
+        "https://a.horstai.org/",
+        "https://a.horstai.org/sitemap.xml"
+      ]
+    },
+    {
+      "count": 2,
+      "text_hash": "fd0d05a54d0a8375242ccca57abc3d8d36b1e965b1fdafd154a3faa4fa3f4a5c",
+      "urls": [
+        "https://horstai.org/cookie-policy/",
+        "https://horstai.org/horstai.org/cookie-policy"
+      ]
+    },
+    {
+      "count": 2,
+      "text_hash": "bd815c0855960a5efe58f1687f7c06c8c376b1b38ed46a65b35dbe746b521b1e",
+      "urls": [
+        "https://horstai.org/wp-admin",
+        "https://horstai.org/wp-admin/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "fd4d5c27f920f9e0b0948f6ebdf52121f0577f91de806c90cb8b0f1a681995f1",
+      "urls": [
+        "https://horstai.org/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "41abcb3cef604766b2faa779f6f6d75895396e57724692e12b059b6d84edaee7",
+      "urls": [
+        "https://horstai.org/2025"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "e27c8252658fdea0cae4607d1a09606a00b95f524ce710182712ba18cbf24e6b",
+      "urls": [
+        "https://horstai.org/about/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "e2a87d4cf4ce1421df020f94772233cd02cd97fda481e381fc7218454a9c9169",
+      "urls": [
+        "https://horstai.org/author/horstai_org/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "da11589bf9569a31df1b61d954ba49888bc122787d10c3cc735dcc8a7db47212",
+      "urls": [
+        "https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "82cc49181ae930dc3e18fbd85d8a3fa75df490b0afdd0f744c64d41ec2af566e",
+      "urls": [
+        "https://horstai.org/category/articles/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "108ae7e67e31deb250f436a27caa6e2de330597ce2bbd90ac6b215a59a5aebfc",
+      "urls": [
+        "https://horstai.org/cdn-cgi/l/email-protection"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "54e5496b89f2ddf88582043ba63de440999fe896e23c6ae4ce5055bbd25a2c90",
+      "urls": [
+        "https://horstai.org/contact/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "7caefd55f9ba558e4a165414534c21fe71418318af411b5d025751bb4a5e0a8f",
+      "urls": [
+        "https://horstai.org/hidden-unemployment-in-europe-which-countries-face-the-greatest-labour-market-slack/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "6fe20f957340f6221aea3dd856cab2554e17ce6a8b33667fe10b7389ea915003",
+      "urls": [
+        "https://horstai.org/how-digital-tools-help-balance-work-and-personal-development/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "b65c445d341820ee687854daf0ab2e35e5602a8b03a53cde6f66e45472ec8da1",
+      "urls": [
+        "https://horstai.org/how-spain-outsmarted-us-tariffs-without-escalating-the-conflict/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "d1318b3093aec64f92da5bbbf34b7cbd79cd4dc1b7b428b45d655cb31aa669b3",
+      "urls": [
+        "https://horstai.org/innovative-time-management-methods-for-an-active-and-balanced-life/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "f0bb21fb76ed01546ed501b82c197a5774760adeffea9f239d8ac900625e26cb",
+      "urls": [
+        "https://horstai.org/legal-notice/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "a4a26bec3bbf094e53b909122e72398fcba51f5f6171f5ff1f5c3a9907bbf69b",
+      "urls": [
+        "https://horstai.org/life-lessons-from-entrepreneurs-who-started-without-investments/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "849519c8afebaa7a0fae6be84604dbc74697bfcd26d61c0b58347e2248a7ced8",
+      "urls": [
+        "https://horstai.org/nvidias-2-billion-deal-could-change-ai-forever-heres-whats-really-happening/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "dd32275c4e977d25a6c0fa346d462930e565cb64f30c2cc82d595e0dc241eeda",
+      "urls": [
+        "https://horstai.org/privacy-policy/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "af93d5136375856bbb6291714c6660c9d337020df01f2e79a8a114aab21d5db2",
+      "urls": [
+        "https://horstai.org/richard-branson-the-rebel-entrepreneur-who-changed-global-business/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "8d03b465c50fe38f51c088e39a07182109fb89acba5c8f88f745ee57f7a789d5",
+      "urls": [
+        "https://horstai.org/secrets-to-successfully-scaling-startups-without-losing-company-culture/"
+      ]
+    },
+    {
+      "count": 1,
+      "text_hash": "c414e2fad2cd223c29f3d5791415b72fac08e48042a1be87bcf545bacef0149c",
+      "urls": [
+        "https://horstai.org/technologies-that-are-changing-the-way-we-work-and-relax/"
+      ]
+    }
+  ],
+  "seeds": [
+    "https://a.horstai.org/?_lp=1",
+    "https://horstai.org/"
+  ],
+  "top_external_hosts": [
+    [
+      "twitter.com",
+      30
+    ],
+    [
+      "www.facebook.com",
+      30
+    ],
+    [
+      "www.pinterest.com",
+      30
+    ],
+    [
+      "fonts.googleapis.com",
+      5
+    ],
+    [
+      "developers.cloudflare.com",
+      2
+    ],
+    [
+      "s.w.org",
+      2
+    ],
+    [
+      "www.cloudflare.com",
+      2
+    ],
+    [
+      "pencidesign.com",
+      1
+    ],
+    [
+      "pencidesign",
+      1
+    ],
+    [
+      "en-gb.wordpress.org",
+      1
+    ],
+    [
+      "europe-north.ai-livenews.info",
+      1
+    ],
+    [
+      "fonts.gstatic.com",
+      1
+    ],
+    [
+      "gmpg.org",
+      1
+    ],
+    [
+      "prophetisystem.com",
+      1
+    ],
+    [
+      "s.gravatar.com",
+      1
+    ],
+    [
+      "timesofindia.indiatimes.com",
+      1
+    ],
+    [
+      "www.ft.com",
+      1
+    ],
+    [
+      "www.google-analytics.com",
+      1
+    ],
+    [
+      "www.reuters.com",
+      1
+    ],
+    [
+      "www.tomshardware.com",
+      1
+    ]
+  ],
+  "top_internal_hosts": [
+    [
+      "horstai.org",
+      364
+    ],
+    [
+      "a.horstai.org",
+      4
+    ]
+  ],
+  "top_query_parameters": [
+    [
+      "url",
+      90
+    ],
+    [
+      "ver",
+      53
+    ],
+    [
+      "p",
+      30
+    ],
+    [
+      "format",
+      30
+    ],
+    [
+      "text",
+      30
+    ],
+    [
+      "u",
+      30
+    ],
+    [
+      "description",
+      30
+    ],
+    [
+      "media",
+      16
+    ],
+    [
+      "display",
+      4
+    ],
+    [
+      "family",
+      4
+    ],
+    [
+      "_lp",
+      1
+    ],
+    [
+      "action",
+      1
+    ],
+    [
+      "reauth",
+      1
+    ],
+    [
+      "redirect_to",
+      1
+    ],
+    [
+      "rsd",
+      1
+    ],
+    [
+      "ad_id",
+      1
+    ],
+    [
+      "creative_id",
+      1
+    ],
+    [
+      "gdpr",
+      1
+    ],
+    [
+      "local_cpc",
+      1
+    ],
+    [
+      "pi",
+      1
+    ],
+    [
+      "source_id",
+      1
+    ],
+    [
+      "trackbox_aff_id",
+      1
+    ]
+  ],
+  "top_redirect_targets": [
+    [
+      "https://horstai.org/cookie-policy/",
+      2
+    ],
+    [
+      "https://horstai.org/wp-login.php?reauth=1&redirect_to=https%3A%2F%2Fhorstai.org%2Fwp-admin%2F",
+      2
+    ],
+    [
+      "https://a.horstai.org/?_lp=1",
+      1
+    ],
+    [
+      "https://horstai.org/",
+      1
+    ],
+    [
+      "https://a.horstai.org/sitemap.xml",
+      1
+    ],
+    [
+      "https://a.horstai.org/robots.txt",
+      1
+    ],
+    [
+      "https://a.horstai.org/",
+      1
+    ],
+    [
+      "https://horstai.org/wp-content/uploads/2019/01/1920x1080-10.png",
+      1
+    ],
+    [
+      "https://horstai.org/2025/",
+      1
+    ],
+    [
+      "https://horstai.org/4.0.1",
+      1
+    ],
+    [
+      "https://horstai.org/about/",
+      1
+    ],
+    [
+      "https://horstai.org/author/horstai_org/",
+      1
+    ],
+    [
+      "https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this/",
+      1
+    ],
+    [
+      "https://horstai.org/button",
+      1
+    ],
+    [
+      "https://horstai.org/category/articles/",
+      1
+    ],
+    [
+      "https://horstai.org/cdn-cgi/l/email-protection",
+      1
+    ],
+    [
+      "https://horstai.org/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+      1
+    ],
+    [
+      "https://horstai.org/comments/feed/",
+      1
+    ],
+    [
+      "https://horstai.org/contact/",
+      1
+    ],
+    [
+      "https://horstai.org/cookie-policy/%5C",
+      1
+    ],
+    [
+      "https://horstai.org/div",
+      1
+    ],
+    [
+      "https://horstai.org/feed/",
+      1
+    ],
+    [
+      "https://horstai.org/feed/atom/",
+      1
+    ],
+    [
+      "https://horstai.org/hidden-unemployment-in-europe-which-countries-face-the-greatest-labour-market-slack/",
+      1
+    ],
+    [
+      "https://horstai.org/horstai.org",
+      1
+    ],
+    [
+      "https://horstai.org/horstai.org/wp-admin/admin-ajax.php",
+      1
+    ],
+    [
+      "https://horstai.org/horstai.org/wp-content/plugins/cookie-law-info/lite/frontend/images",
+      1
+    ],
+    [
+      "https://horstai.org/horstai.org/wp-includes/js/wp-emoji-loader.min.js",
+      1
+    ],
+    [
+      "https://horstai.org/horstai.org/wp-includes/js/wp-emoji-release.min.js",
+      1
+    ],
+    [
+      "https://horstai.org/how-digital-tools-help-balance-work-and-personal-development/",
+      1
+    ],
+    [
+      "https://horstai.org/how-spain-outsmarted-us-tariffs-without-escalating-the-conflict/",
+      1
+    ],
+    [
+      "https://horstai.org/index.js",
+      1
+    ],
+    [
+      "https://horstai.org/innovative-time-management-methods-for-an-active-and-balanced-life/",
+      1
+    ],
+    [
+      "https://horstai.org/js",
+      1
+    ],
+    [
+      "https://horstai.org/legal-notice/",
+      1
+    ],
+    [
+      "https://horstai.org/life-lessons-from-entrepreneurs-who-started-without-investments/",
+      1
+    ],
+    [
+      "https://horstai.org/logo-1.png",
+      1
+    ],
+    [
+      "https://horstai.org/nvidias-2-billion-deal-could-change-ai-forever-heres-whats-really-happening/",
+      1
+    ],
+    [
+      "https://horstai.org/privacy-policy/",
+      1
+    ],
+    [
+      "https://horstai.org/richard-branson-the-rebel-entrepreneur-who-changed-global-business/",
+      1
+    ]
+  ],
+  "variant_summary": [
+    {
+      "largest_cluster_candidates": 1,
+      "seed": "https://a.horstai.org/?_lp=1",
+      "unique_variants": 2
+    },
+    {
+      "largest_cluster_candidates": 1,
+      "seed": "https://horstai.org/",
+      "unique_variants": 1
+    }
+  ]
+}

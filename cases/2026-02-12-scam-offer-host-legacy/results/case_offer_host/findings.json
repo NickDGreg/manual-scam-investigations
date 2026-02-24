@@ -1,0 +1,125 @@
+{
+  "config": {
+    "allow_subdomains": true,
+    "connect_timeout": 8.0,
+    "delay": 0.4,
+    "max_depth": 4,
+    "max_pages": 200,
+    "read_timeout": 12.0
+  },
+  "correlation": {
+    "certificate_san_domains": [],
+    "shared_certs": [],
+    "shared_ips": []
+  },
+  "crawl": {
+    "external_urls": [],
+    "internal_urls": [
+      "https://a.horstai.org/?_lp=1",
+      "https://horstai.org/"
+    ],
+    "pages": [
+      {
+        "content_type": null,
+        "depth": 0,
+        "discovered_external": [],
+        "discovered_internal": [],
+        "error": "HTTPSConnectionPool(host='a.horstai.org', port=443): Max retries exceeded with url: /?_lp=1 (Caused by NameResolutionError(\"HTTPSConnection(host='a.horstai.org', port=443): Failed to resolve 'a.horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+        "final_url": null,
+        "redirect_chain": [],
+        "requested_url": "https://a.horstai.org/?_lp=1",
+        "source": null,
+        "status": null
+      },
+      {
+        "content_type": null,
+        "depth": 0,
+        "discovered_external": [],
+        "discovered_internal": [],
+        "error": "HTTPSConnectionPool(host='horstai.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='horstai.org', port=443): Failed to resolve 'horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))",
+        "final_url": null,
+        "redirect_chain": [],
+        "requested_url": "https://horstai.org/",
+        "source": null,
+        "status": null
+      }
+    ],
+    "pages_crawled": 2
+  },
+  "generated_at_utc": "2026-02-12T09:34:25.390314+00:00",
+  "hosts": {
+    "a.horstai.org": {
+      "dns_ips": [],
+      "errors": [
+        "DNS: [Errno 8] nodename nor servname provided, or not known",
+        "TLS: [Errno 8] nodename nor servname provided, or not known"
+      ],
+      "tls": {}
+    },
+    "horstai.org": {
+      "dns_ips": [],
+      "errors": [
+        "DNS: [Errno 8] nodename nor servname provided, or not known",
+        "TLS: [Errno 8] nodename nor servname provided, or not known"
+      ],
+      "tls": {}
+    }
+  },
+  "path_discovery": {
+    "https://a.horstai.org": [],
+    "https://horstai.org": []
+  },
+  "seeds": [
+    "https://a.horstai.org/?_lp=1",
+    "https://horstai.org/"
+  ],
+  "variant_probe": [
+    {
+      "clusters": [
+        {
+          "candidates": [
+            "https://a.horstai.org/?_lp=1"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='a.horstai.org', port=443): Max retries exceeded with url: /?_lp=1 (Caused by NameResolutionError(\"HTTPSConnection(host='a.horstai.org', port=443): Failed to resolve 'a.horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://a.horstai.org/"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='a.horstai.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='a.horstai.org', port=443): Failed to resolve 'a.horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ],
+      "seed": "https://a.horstai.org/?_lp=1",
+      "tested": [
+        {
+          "candidate": "https://a.horstai.org/?_lp=1",
+          "error": "HTTPSConnectionPool(host='a.horstai.org', port=443): Max retries exceeded with url: /?_lp=1 (Caused by NameResolutionError(\"HTTPSConnection(host='a.horstai.org', port=443): Failed to resolve 'a.horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://a.horstai.org/",
+          "error": "HTTPSConnectionPool(host='a.horstai.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='a.horstai.org', port=443): Failed to resolve 'a.horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ]
+    },
+    {
+      "clusters": [
+        {
+          "candidates": [
+            "https://horstai.org/"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='horstai.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='horstai.org', port=443): Failed to resolve 'horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ],
+      "seed": "https://horstai.org/",
+      "tested": [
+        {
+          "candidate": "https://horstai.org/",
+          "error": "HTTPSConnectionPool(host='horstai.org', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='horstai.org', port=443): Failed to resolve 'horstai.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ]
+    }
+  ]
+}

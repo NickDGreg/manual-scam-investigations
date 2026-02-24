@@ -1,0 +1,198 @@
+# Crypto service overview and methods
+                    </div>
+                </div>
+			
+			                            <div id="overview_0" class="panel--top--extra panel--bottom--extra">
+                                <div class="container">
+                                    <div class="grid">
+										                                            <section class="grid__item desk--eight-twelfths">
+												                                                    <p class="p-slab">As cryptocurrency and blockchain technology have become mainstream, so have an evolving list of risks: heightened regulatory scrutiny and coordinated global enforcement with minimal framework or guidance. Increased cybersecurity threats from an ever-growing list of threat actors. New and unique asset classes with novel fraud and money laundering vulnerabilities. </p>
+																								<p><span data-contrast="auto">In a fast-paced, unprecedented industry, clients turn to StoneTurn’s global, multi-disciplinary team of experts with decades of combined experience helping clients trace cryptocurrency assets, investigate cryptocurrency theft and proactively identify and mitigate compliance risks to ensure our clients are set up for long term success. </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></p>
+<p><span data-contrast="auto">Our team of TRM Labs-certified blockchain intelligence experts, forensic accountants, data scientists, and cybersecurity professionals leverage both on-chain and off-chain tools and techniques to tackle a wide range of issues. We help victims recover losses, enable stakeholders to seize opportunities with greater confidence, and assist clients with successfully balancing innovation, security, and transparency.</span></p>
+                                            </section>
+										                                        <section class="grid__item grid--right desk--three-twelfths sidebar">
+											                                                <div class="services-sidebar">
+                                                    <strong class="h6">Related Services:</strong>
+                                                    <ul>
+														                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/aml-financial-crimes-and-fraud-investigations/">AML, Financial Crimes and Fraud Investigations</a>
+                                                                </li>
+															                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/anti-bribery-and-corruption/">Anti-Bribery and Corruption</a>
+                                                                </li>
+															                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/asset-tracing-and-recovery/">Asset Tracing and Recovery</a>
+                                                                </li>
+															                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/business-intelligence/">Business Intelligence</a>
+                                                                </li>
+															                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/forensic-accounting/">Forensic Accounting</a>
+                                                                </li>
+															                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/investigative-due-diligence/">Investigative Due Diligence</a>
+                                                                </li>
+															                                                                <li class="">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/litigation-support/">Litigation Support</a>
+                                                                </li>
+															                                                                <li class="hidden">
+                                                                    <a href="https://stoneturn.com/service/investigations-intelligence/regulatory-investigations/">Regulatory Investigations</a>
+                                                                </li>
+															                                                    </ul>
+                                                    <button class="more-services-button">
+                                                        <span>more</span>
+                                                        <svg width="9" height="8" viewBox="0 0 9 8" fill="none"
+                                                             xmlns="http://www.w3.org/2000/svg">
+                                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                                  d="M0 0.780029L4.49981 5.25528L9 0.780029V3.30427L4.49981 7.78003L0 3.30427V0.780029Z"
+                                                                  fill="#47BCA5"/>
+                                                        </svg>
+                                                    </button>
+                                                </div>
+											                                        </section>
+                                    </div>
+                                </div>
+                            </div>
+							                            <div  class="content-slider" >
+																	                                                    <div class="slide">
+                                                        <div class="content-slider-item align-center">
+                                                            <div class="container">
+                                                                <div class="inner">
+                                                                    <div class="columns">
+                                                                        <blockquote>
+																			<img fetchpriority="high" src="https://stoneturn.com/wp-content/uploads/2025/04/slider-quotemar.svg" alt="Quotes" width="640" height="1" class="skip-lazy" >                                                                            <p >I was very impressed by the commercial approach and understanding for need of urgency. They scoped the engagement quickly and the speed they produced the product was impressive.</p>
+																			                                                                                <cite >– <i>Chambers, </i> Quoting a Client</cite>
+																			                                                                        </blockquote>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+												                                                    <div class="slide">
+                                                        <div class="content-slider-item align-center">
+															                                                            <div class="container">
+                                                                <div class="inner">
+                                                                    <div class="columns">
+																																					                                                                                <div class="column">
+                                                                                    <div class="stats-item">
+																						                                                                                            <div class="number" >13</div>
+																																												                                                                                            <p >Offices across 5 continents </p>
+																						                                                                                    </div>
+                                                                                </div>
+																																																								                                                                                <div class="column">
+                                                                                    <div class="stats-item">
+																						                                                                                            <div class="number" >100+</div>
+																																												                                                                                            <p >Countries with on the ground experience</p>
+																						                                                                                    </div>
+                                                                                </div>
+																																																								                                                                                <div class="column">
+                                                                                    <div class="stats-item">
+																						                                                                                            <div class="number" >20+</div>
+																																												                                                                                            <p >Languages</p>
+																						                                                                                    </div>
+                                                                                </div>
+																																					                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+												                            </div>
+							                            <div id="how-we-help_1" class="panel--extra service-help-grey">
+                                <div class="container service-help__content">
+                                    <div class="grid">
+										                                            <div class="grid__item one-whole service-help__sub-line">
+                                                <h2>How We Help</h2>
+                                                <hr>
+                                            </div>
+																															                                                <div class="service-help__section panel blue">
+													                                                        <div class="grid__item desk--three-twelfths lap--three-twelfths">
+                                                            <h3 class="service-help__section__title">Proficiency Across the Investigative Lifecycle </h3>
+                                                        </div>
+																										                                                        <div class="grid__item desk--eight-twelfths lap--eight-twelfths"><p><span data-contrast="auto">Our cryptocurrency intelligence experts are adept at identifying sources of criminal and unethical conduct, and implementing procedures and protocols to avoid future issues. </span><span data-contrast="auto">We assist in the identification, analysis, and recovery of cryptocurrency lost to theft or fraud through targeted on-chain investigations. Our investigation experience includes: </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></p>
+<ul>
+<li><span data-contrast="auto">Exchange and DeFi hacks  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+<li><span data-contrast="auto">Forensic accounting and on-chain investigation of ICOs and NFT projects  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+<li><span data-contrast="auto">Misstatements between company records and blockchain data  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+<li><span data-contrast="auto">Recovery of assets lost to theft or scams  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+<li><span data-contrast="auto">Insider threats and attacks  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+<li><span data-contrast="auto">ICO exit scams  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+<li><span data-contrast="auto">Concerns or allegations of wash trading or other market manipulation</span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></li>
+</ul>
+</div>
+													                                                </div>
+											                                                <div class="service-help__section panel blue">
+													                                                        <div class="grid__item desk--three-twelfths lap--three-twelfths">
+                                                            <h3 class="service-help__section__title">Building Trust and Transparency </h3>
+                                                        </div>
+																										                                                        <div class="grid__item desk--eight-twelfths lap--eight-twelfths"><p><span data-contrast="auto">StoneTurn offers step-by-step support and advisory services to help clients respond to a range of criminal, civil, and regulatory enforcement actions, from administrative disciplinary measures to possible fines and/or penalties. Our team takes a client and industry-specific approach, assisting clients in the cryptocurrency industry and organizations leveraging blockchain technology, to discreetly resolve investigations without disrupting day-to-day operations. </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></p>
+<p><span data-contrast="auto">In addition to crypto and blockchain investigations, we deliver proven expertise in employee and witness interviews, investigations, transaction monitoring, forensic accounting, data analytics, asset tracing, advisory, compliance, and cybersecurity.  </span><span data-ccp-props="{&quot;335559739&quot;:0}"> </span></p>
+</div>
+													                                                </div>
+											                                                <div class="service-help__section panel blue">
+													                                                        <div class="grid__item desk--three-twelfths lap--three-twelfths">
+                                                            <h3 class="service-help__section__title">Future Proofing Systems</h3>
+                                                        </div>
+																										                                                        <div class="grid__item desk--eight-twelfths lap--eight-twelfths"><p><span class="TextRun SCXW132239156 BCX0" lang="EN-US" xml:lang="EN-US" data-contrast="auto"><span class="NormalTextRun SCXW132239156 BCX0">Having partnered with leading blockchain investigative services, including TRM Labs, StoneTurn </span><span class="NormalTextRun SCXW132239156 BCX0">remains</span><span class="NormalTextRun SCXW132239156 BCX0"> ahead of the curve </span><span class="NormalTextRun SCXW132239156 BCX0">leveraging</span> <span class="NormalTextRun SCXW132239156 BCX0">cutting-edge</span><span class="NormalTextRun SCXW132239156 BCX0"> blockchain analytics tools, staying informed of emerging trends, and applying deep </span><span class="NormalTextRun SCXW132239156 BCX0">expertise</span><span class="NormalTextRun SCXW132239156 BCX0"> in a rapidly evolving digital asset landscape. Our team of crypto fraud investigators, asset </span><span class="NormalTextRun ContextualSpellingAndGrammarErrorV2Themed SCXW132239156 BCX0">tracing</span><span class="NormalTextRun SCXW132239156 BCX0"> and recovery experts, and advisors on cryptocurrency and digital asset compliance work collaboratively to </span><span class="NormalTextRun SCXW132239156 BCX0">identify</span><span class="NormalTextRun SCXW132239156 BCX0">, assess, remediate, and resolve these sensitive matters quickly and efficiently, </span><span class="NormalTextRun SCXW132239156 BCX0">enabling organizations to </span><span class="NormalTextRun SCXW132239156 BCX0">demonstrate</span><span class="NormalTextRun SCXW132239156 BCX0"> they are staying “a step ahead” in remediating any wrongdoing for the long term. </span></span><span class="EOP SCXW132239156 BCX0" data-ccp-props="{&quot;335559739&quot;:0}"> </span></p>
+</div>
+													                                                </div>
+																					                                    </div>
+                                </div>
+                            </div>
+							                                <div  class="cta-block">
+									<img src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201080%20146'%3E%3C/svg%3E" alt="Our team’s technology capabilities to solve our clients most complex issues" width="1080" height="146" class="bg" data-lazy-src="https://stoneturn.com/wp-content/uploads/2017/04/cta-image.jpg" ><noscript><img src="https://stoneturn.com/wp-content/uploads/2017/04/cta-image.jpg" alt="Our team’s technology capabilities to solve our clients most complex issues" width="1080" height="146" class="bg" ></noscript>                                    <div class="container">
+                                        <div class="inner">
+											                                                <div class="title">
+                                                    <h3>Our team’s technology capabilities can be integrated to solve our clients most complex issues.</h3>
+                                                </div>
+																						                                                <div class="button">
+                                                    <a href="https://stoneturn.com/service/data-technology-security/" target="_blank">
+														Learn more                                                        <svg width="20" height="17" viewBox="0 0 20 17" fill="none"
+                                                             xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M8.106 9.597C7.455 9.597 6.93 9.072 6.93 8.421C6.93 7.77 7.455 7.245 8.106 7.245C8.757 7.245 9.282 7.77 9.282 8.421C9.282 9.072 8.736 9.597 8.106 9.597ZM11.571 9.597C10.92 9.597 10.395 9.072 10.395 8.421C10.395 7.77 10.92 7.245 11.571 7.245C12.201 7.245 12.747 7.77 12.747 8.421C12.747 9.072 12.201 9.597 11.571 9.597ZM18.501 9.597C17.85 9.597 17.325 9.072 17.325 8.421C17.325 7.77 17.85 7.245 18.501 7.245C19.152 7.245 19.677 7.77 19.677 8.421C19.677 9.072 19.152 9.597 18.501 9.597ZM15.036 9.597C14.385 9.597 13.86 9.072 13.86 8.421C13.86 7.77 14.385 7.245 15.036 7.245C15.687 7.245 16.212 7.77 16.212 8.421C16.212 9.072 15.687 9.597 15.036 9.597ZM4.641 9.597C3.99 9.597 3.465 9.072 3.465 8.421C3.465 7.77 3.99 7.245 4.641 7.245C5.292 7.245 5.817 7.77 5.817 8.421C5.817 9.072 5.292 9.597 4.641 9.597ZM1.176 9.597C0.525 9.597 0 9.072 0 8.421C0 7.77 0.525 7.245 1.176 7.245C1.827 7.245 2.352 7.77 2.352 8.421C2.352 9.072 1.827 9.597 1.176 9.597ZM16.716 7.182C16.065 7.182 15.54 6.657 15.54 6.006C15.54 5.355 16.065 4.83 16.716 4.83C17.367 4.83 17.892 5.355 17.892 6.006C17.892 6.657 17.367 7.182 16.716 7.182ZM14.931 4.767C14.28 4.767 13.755 4.242 13.755 3.591C13.755 2.94 14.28 2.415 14.931 2.415C15.582 2.415 16.107 2.94 16.107 3.591C16.107 4.242 15.582 4.767 14.931 4.767ZM13.146 2.352C12.495 2.352 11.97 1.827 11.97 1.176C11.97 0.525001 12.495 0 13.146 0C13.797 0 14.322 0.525001 14.322 1.176C14.322 1.827 13.797 2.352 13.146 2.352ZM16.716 12.012C16.065 12.012 15.54 11.487 15.54 10.836C15.54 10.185 16.065 9.66 16.716 9.66C17.367 9.66 17.892 10.185 17.892 10.836C17.892 11.487 17.367 12.012 16.716 12.012ZM14.931 14.427C14.28 14.427 13.755 13.902 13.755 13.251C13.755 12.6 14.28 12.075 14.931 12.075C15.582 12.075 16.107 12.6 16.107 13.251C16.107 13.902 15.582 14.427 14.931 14.427ZM13.146 16.842C12.495 16.842 11.97 16.317 11.97 15.666C11.97 15.015 12.495 14.49 13.146 14.49C13.797 14.49 14.301 15.015 14.322 15.666C14.343 16.317 13.797 16.842 13.146 16.842Z"
+                                                                  fill="#1BFAFF"/>
+                                                        </svg>
+                                                    </a>
+                                                </div>
+											                                        </div>
+                                    </div>
+                                </div>
+							                                <div id="experts_2" class="block-team panel--extra">
+                                    <div class="container">
+                                        <div class="grid">
+											                                                <div class="grid__item one-whole">
+                                                    <h2>Experts</h2>
+                                                    <hr>
+                                                </div>
+											                                            <div class="facetwp-template">
+												<!--fwp-loop-->
+<div class="grid__item desk--one-quarter lap--one-third palm--one-whole">
+    <div class="member_tile">
+        <a href="https://stoneturn.com/who-we-are/our-people/allen-d-applbaum/">
+			<img width="740" height="820" src="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20740%20820'%3E%3C/svg%3E" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Allen D. Applbaum" decoding="async" fetchpriority="high" data-lazy-srcset="https://stoneturn.com/wp-content/uploads/2025/06/Applbaum_740x820r.webp 740w, https://stoneturn.com/wp-content/uploads/2025/06/Applbaum_740x820r-271x300.webp 271w" data-lazy-sizes="(max-width: 740px) 100vw, 740px" data-lazy-src="https://stoneturn.com/wp-content/uploads/2025/06/Applbaum_740x820r.webp" /><noscript><img width="740" height="820" src="https://stoneturn.com/wp-content/uploads/2025/06/Applbaum_740x820r.webp" class="attachment-post-thumbnail size-post-thumbnail wp-post-image" alt="Allen D. Applbaum" decoding="async" fetchpriority="high" srcset="https://stoneturn.com/wp-content/uploads/2025/06/Applbaum_740x820r.webp 740w, https://stoneturn.com/wp-content/uploads/2025/06/Applbaum_740x820r-271x300.webp 271w" sizes="(max-width: 740px) 100vw, 740px" /></noscript>            <div class="member_tile__info">
+                <h4 class="member_tile__info__name">Allen D. Applbaum</h4>
+                <h5 class="member_tile__info__position">
+					Partner                </h5>
+                <div class="member_tile__info__contacts">
+
+# FTX insight excerpt
+</a>
+<a href="#" class="no-click">
+ <i class="fa fa-envelope-o fa-lg st-custom-button" data-network="email" aria-hidden="true"></i> 
+</a>
+<a href="#" class="no-click">
+  <i class="fa fa-share-alt fa-lg st-custom-button" data-network="sharethis" aria-hidden="true"></i>
+</a>
+      </div><!-- share -->
+
+      <div class="grid__item desk--eight-twelfths lap--eleven-twelfths insights-article">
+        <article id="post-10086" class="post-10086 insight type-insight status-publish has-post-thumbnail hentry shared_locations-boston practice_areas-asset-tracing-and-recovery practice_areas-cryptocurrency-and-blockchain-investigations practice_areas-forensic-accounting practice_areas-investigations-and-intelligence shared_tags-cryptocurrency-and-blockchain-investigations shared_tags-investigations insights_categories-law360 insights_author-kyla-curley">
+          <p>Since the end of 2022, the bankruptcy case of FTX Trading Ltd. in the U.S. Bankruptcy Court for the District of Delaware has been one of the most interesting cases to follow. As many of the details between the FTX case and the trial of former FTX CEO Sam Bankman-Fried could be mistaken for a Hollywood script, the case attracted attention from a spectrum of audiences beyond the legal community.</p>
+<p>But what&#8217;s perhaps more telling about the FTX case is the anticipated outcome for investors: In May, FTX announced a Chapter 11 plan for most of their customers, including individual investors, to be made whole on their initial investment, plus interest. And on June 25, the judge in the case approved a vote on the plan.</p>
+<p>This counters two myths about digital currencies and innovation: 1) that transactions involving crypto- or digital assets are nearly impossible to trace and capture, and 2) that the federal government can&#8217;t keep up with innovation in the private sector to stamp out fraud and corruption.</p>
+<p><a href="https://www.law360.com/delaware/articles/1853314/what-ftx-case-taught-us-about-digital-asset-recoverability" target="_blank" rel="noopener">Read more in Law360.</a></p>
+<hr />
+<hr />
+<p>If you would like to discuss any of the information above, please reach out to <a href="https://stoneturn.com/who-we-are/our-people/kyla-curley/" target="_blank" rel="noopener">Kyla Curley</a>.<br />
+Find out about StoneTurn&#8217;s <a href="https://stoneturn.com/practice-areas/investigations/cryptocurrency-investigations-and-intelligence/" target="_blank" rel="noopener">Cryptocurrency Investigations and Intelligence services here</a>.</p>
+          
+        </article>    

@@ -1,0 +1,3 @@
+# Service page claim keywords (license/regulated/guarantee/upfront/etc.)
+
+# Asset tracing page claim keywords (guarantee/upfront/fee/gas/success rate)

@@ -1,0 +1,312 @@
+{
+  "config": {
+    "allow_subdomains": true,
+    "connect_timeout": 8.0,
+    "delay": 0.4,
+    "max_depth": 4,
+    "max_pages": 200,
+    "read_timeout": 12.0
+  },
+  "correlation": {
+    "certificate_san_domains": [],
+    "shared_certs": [],
+    "shared_ips": []
+  },
+  "crawl": {
+    "external_urls": [],
+    "internal_urls": [
+      "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+      "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D"
+    ],
+    "pages": [
+      {
+        "content_type": null,
+        "depth": 0,
+        "discovered_external": [],
+        "discovered_internal": [],
+        "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))",
+        "final_url": null,
+        "redirect_chain": [],
+        "requested_url": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+        "source": null,
+        "status": null
+      },
+      {
+        "content_type": null,
+        "depth": 0,
+        "discovered_external": [],
+        "discovered_internal": [],
+        "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))",
+        "final_url": null,
+        "redirect_chain": [],
+        "requested_url": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1",
+        "source": null,
+        "status": null
+      }
+    ],
+    "pages_crawled": 2
+  },
+  "generated_at_utc": "2026-02-11T13:39:17.421164+00:00",
+  "hosts": {
+    "info.clianewsweekly.info": {
+      "dns_ips": [],
+      "errors": [
+        "DNS: [Errno 8] nodename nor servname provided, or not known",
+        "TLS: [Errno 8] nodename nor servname provided, or not known"
+      ],
+      "tls": {}
+    },
+    "info.freeoffersignup.info": {
+      "dns_ips": [],
+      "errors": [
+        "DNS: [Errno 8] nodename nor servname provided, or not known",
+        "TLS: [Errno 8] nodename nor servname provided, or not known"
+      ],
+      "tls": {}
+    }
+  },
+  "path_discovery": {
+    "https://info.clianewsweekly.info": [],
+    "https://info.freeoffersignup.info": []
+  },
+  "seeds": [
+    "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+    "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D"
+  ],
+  "variant_probe": [
+    {
+      "clusters": [
+        {
+          "candidates": [
+            "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/ (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ],
+      "seed": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+      "tested": [
+        {
+          "candidate": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+          "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/",
+          "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/ (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n",
+          "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_subid=1vf9393.41d.gr56n (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14",
+          "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+          "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.clianewsweekly.info/global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1",
+          "error": "HTTPSConnectionPool(host='info.clianewsweekly.info', port=443): Max retries exceeded with url: /global-news/gl-tarrifs-europe-bitechchain-the-guardian-v4-offer-univ-copyw/?_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&_token=un758neg5hbi.1770901353.1.8eaffcbad3f487318c472b3019385a14&offer=https%3A%2F%2Fa.horstai.org%2F%3F_lp%3D1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.clianewsweekly.info', port=443): Failed to resolve 'info.clianewsweekly.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ]
+    },
+    {
+      "clusters": [
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/ (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?adset_id=%7Badset_id%7D"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?adset_id=%7Badset_id%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?aff_id=%7Baff_id%7D"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?aff_id=%7Baff_id%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?campaign_id=1053"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?campaign_id=1053 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?campaign_name=Farm_red+10+FR+Tariffs+-+Purchase"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?campaign_name=Farm_red+10+FR+Tariffs+-+Purchase (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?dicbo=%7Bdicbo%7D"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?dicbo=%7Bdicbo%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?fbclid=%7Bfbclid%7D"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?fbclid=%7Bfbclid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?gclid=%7Bgclid%7D"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?gclid=%7Bgclid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?landing_id=3109"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?landing_id=3109 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?offer_name=Multi+-+Bitechchain+V33"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?offer_name=Multi+-+Bitechchain+V33 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidates": [
+            "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1"
+          ],
+          "count": 1,
+          "fingerprint": "error:HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ],
+      "seed": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D",
+      "tested": [
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&dicbo=%7Bdicbo%7D&fbclid=%7Bfbclid%7D&gclid=%7Bgclid%7D&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&qclid=%7Bqclid%7D&rdt_cid=5079643133717973620&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&tbclid=%7Bclick_id%7D&trackbox_aff_id=1&twclid=%7Btwclid%7D&zpbid=%7Bzpbid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/ (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&campaign_name=Farm_red+10+FR+Tariffs+-+Purchase&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&placement=%7Bplacement%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?adset_id=%7Badset_id%7D",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?adset_id=%7Badset_id%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?aff_id=%7Baff_id%7D",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?aff_id=%7Baff_id%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?campaign_id=1053",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?campaign_id=1053 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?campaign_name=Farm_red+10+FR+Tariffs+-+Purchase",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?campaign_name=Farm_red+10+FR+Tariffs+-+Purchase (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?dicbo=%7Bdicbo%7D",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?dicbo=%7Bdicbo%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?fbclid=%7Bfbclid%7D",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?fbclid=%7Bfbclid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?gclid=%7Bgclid%7D",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?gclid=%7Bgclid%7D (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?landing_id=3109",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?landing_id=3109 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?offer_name=Multi+-+Bitechchain+V33",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?offer_name=Multi+-+Bitechchain+V33 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        },
+        {
+          "candidate": "https://info.freeoffersignup.info/64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1",
+          "error": "HTTPSConnectionPool(host='info.freeoffersignup.info', port=443): Max retries exceeded with url: /64548c27/mu-bitechchain-v33/?ad_id=2418352134876346783&adset_id=%7Badset_id%7D&aff_id=%7Baff_id%7D&campaign_id=1053&landing_id=3109&offer_name=Multi+-+Bitechchain+V33&pi=a2_htssyr7snznl&pi_event=%7Bpi_event%7D&source_id=Reddit&sub1=%7Bsub1%7D&subid=1vf9393.41d.gr56n&trackbox_aff_id=1 (Caused by NameResolutionError(\"HTTPSConnection(host='info.freeoffersignup.info', port=443): Failed to resolve 'info.freeoffersignup.info' ([Errno 8] nodename nor servname provided, or not known)\"))"
+        }
+      ]
+    }
+  ]
+}

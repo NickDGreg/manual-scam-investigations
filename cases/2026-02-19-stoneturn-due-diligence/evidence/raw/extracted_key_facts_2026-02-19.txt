@@ -1,0 +1,880 @@
+# Domain (RDAP)
+1:{"objectClassName":"domain","handle":"114787497_DOMAIN_COM-VRSN","ldhName":"STONETURN.COM","links":[{"value":"https:\/\/rdap.verisign.com\/com\/v1\/domain\/STONETURN.COM","rel":"self","href":"https:\/\/rdap.verisign.com\/com\/v1\/domain\/STONETURN.COM","type":"application\/rdap+json"},{"value":"https:\/\/rdap.misk.com\/domain\/STONETURN.COM","rel":"related","href":"https:\/\/rdap.misk.com\/domain\/STONETURN.COM","type":"application\/rdap+json"}],"status":["client transfer prohibited"],"entities":[{"objectClassName":"entity","handle":"401","roles":["registrar"],"links":[{"href":"http:\/\/www.misk.com","type":"text\/html","value":"https:\/\/rdap.misk.com\/","rel":"about"}],"publicIds":[{"type":"IANA Registrar ID","identifier":"401"}],"vcardArray":["vcard",[["version",{},"text","4.0"],["fn",{},"text","Misk.com, Inc."]]],"entities":[{"objectClassName":"entity","roles":["abuse"],"vcardArray":["vcard",[["version",{},"text","4.0"],["fn",{},"text",""],["tel",{"type":"voice"},"uri","tel:+1.4252304250"],["email",{},"text","abuse@misk.com"]]]}]}],"events":[{"eventAction":"registration","eventDate":"2004-03-22T14:15:47Z"},{"eventAction":"expiration","eventDate":"2027-03-22T13:15:47Z"},{"eventAction":"last changed","eventDate":"2023-12-28T21:07:06Z"},{"eventAction":"last update of RDAP database","eventDate":"2026-02-19T12:06:28Z"}],"secureDNS":{"delegationSigned":false},"nameservers":[{"objectClassName":"nameserver","ldhName":"NS1.MISK.COM"},{"objectClassName":"nameserver","ldhName":"NS2.MISK.COM"}],"rdapConformance":["rdap_level_0","icann_rdap_technical_implementation_guide_1","icann_rdap_response_profile_1"],"notices":[{"title":"Terms of Service","description":["Service subject to Terms of Use."],"links":[{"href":"https:\/\/www.verisign.com\/domain-names\/registration-data-access-protocol\/terms-service\/index.xhtml","type":"text\/html","value":"https:\/\/rdap.verisign.com\/com\/v1\/domain\/stoneturn.com","rel":"terms-of-service"}]},{"title":"Status Codes","description":["For more information on domain status codes, please visit https:\/\/icann.org\/epp"],"links":[{"href":"https:\/\/icann.org\/epp","type":"text\/html"}]},{"title":"RDDS Inaccuracy Complaint Form","description":["URL of the ICANN RDDS Inaccuracy Complaint Form: https:\/\/icann.org\/wicf"],"links":[{"href":"https:\/\/icann.org\/wicf","type":"text\/html","value":"https:\/\/rdap.verisign.com\/com\/v1\/domain\/stoneturn.com","rel":"help"}]}]}
+
+# Wayback first captures
+[["timestamp","original","statuscode","mimetype"],
+["20040407130126","http://stoneturn.com:80/","200","text/html"],
+["20040407172204","http://www.stoneturn.com:80/","200","text/html"],
+["20040521033504","http://www.stoneturn.com:80/","200","text/html"],
+["20040522150849","http://stoneturn.com:80/","200","text/html"],
+["20040812153916","http://www.stoneturn.com:80/","200","text/html"],
+["20040924024919","http://www.stoneturn.com:80/","200","text/html"],
+["20041206221957","http://www.stoneturn.com:80/","200","text/html"],
+["20050204124221","http://www.stoneturn.com:80/","200","text/html"],
+["20050206192638","http://www.stoneturn.com:80/","200","text/html"],
+["20050210080937","http://www.stoneturn.com:80/","200","text/html"],
+["20050213094331","http://stoneturn.com:80/","200","text/html"],
+["20050308195000","http://www.stoneturn.com:80/","200","text/html"],
+["20051215154230","http://www.stoneturn.com:80/","200","text/html"],
+["20060206002341","http://stoneturn.com:80/","200","text/html"],
+
+# StoneTurn legal entities from privacy page
+76:	<meta name="description" content="This Privacy Policy explains how we collect, store and use your Personal Information when you visit or use this and other online services offered by StoneTurn Group, LLP and its affiliates (“StoneTurn”)." />
+81:	<meta property="og:description" content="This Privacy Policy explains how we collect, store and use your Personal Information when you visit or use this and other online services offered by StoneTurn Group, LLP and its affiliates (“StoneTurn”)." />
+86:	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://stoneturn.com/privacy-policy/","url":"https://stoneturn.com/privacy-policy/","name":"Privacy Policy - StoneTurn","isPartOf":{"@id":"https://stoneturn.com/#website"},"datePublished":"2017-03-06T21:44:03+00:00","dateModified":"2025-07-24T20:42:36+00:00","description":"This Privacy Policy explains how we collect, store and use your Personal Information when you visit or use this and other online services offered by StoneTurn Group, LLP and its affiliates (“StoneTurn”).","breadcrumb":{"@id":"https://stoneturn.com/privacy-policy/#breadcrumb"},"inLanguage":"en-US","potentialAction":[{"@type":"ReadAction","target":["https://stoneturn.com/privacy-policy/"]}]},{"@type":"BreadcrumbList","@id":"https://stoneturn.com/privacy-policy/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://stoneturn.com/"},{"@type":"ListItem","position":2,"name":"Privacy Policy"}]},{"@type":"WebSite","@id":"https://stoneturn.com/#website","url":"https://stoneturn.com/","name":"StoneTurn","description":"Leaving no stone unturned.","publisher":{"@id":"https://stoneturn.com/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://stoneturn.com/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"en-US"},{"@type":"Organization","@id":"https://stoneturn.com/#organization","name":"StoneTurn","url":"https://stoneturn.com/","logo":{"@type":"ImageObject","inLanguage":"en-US","@id":"https://stoneturn.com/#/schema/logo/image/","url":"https://stoneturn.com/wp-content/uploads/2022/02/StoneTurn-Logo-002.png","contentUrl":"https://stoneturn.com/wp-content/uploads/2022/02/StoneTurn-Logo-002.png","width":900,"height":210,"caption":"StoneTurn"},"image":{"@id":"https://stoneturn.com/#/schema/logo/image/"},"sameAs":["https://www.linkedin.com/company/stoneturn-group-llp/","https://www.youtube.com/channel/UC4SyURhL_g6q1BgvFG8muvA"]}]}</script>
+733:<p>Your privacy is important to us. This Privacy Policy explains how we collect, store and use your Personal Information when you visit or use this and other online services offered by StoneTurn Group, LLP and its affiliates (“StoneTurn”). For purposes of this Privacy Policy, Personal Information includes any information that identifies, relates to, describes, is capable of being associated with, or could reasonably be linked, directly or indirectly with a particular individual, including, but not limited to, a first and last name, email address, a home, postal or other physical address, an IP address, and phone number (“Personal Information”).</p>
+812:<p>Chief Privacy Officer, StoneTurn Group, LLP, 75 State Street, Suite 1710, Boston, MA 02109. info@stoneturn.com, +1 617 570 3700</p>
+813:<p>StoneTurn Group South Africa (PTY) LTD, 244 Jean Avenue, Norma Jean Square, Unit 5, Centurion, Gauteng 0046. info@stoneturn.com, +1 617 570 3700</p>
+814:<p>StoneTurn UK Limited, Genesis House, 17 Godliman Street, London, EC4V 5BD. info@stoneturn.com, +44 20 7427 0400</p>
+816:<p>StoneTurn Singapore Private Limited, 88 Market Street, Suite 21-01, CapitaSpring, Singapore, 048948.info@stoneturn.com, +1 617 570 3700</p>
+976:					©2026 StoneTurn Group, LLP. All rights reserved.
+
+# UK entity overview (Companies House 12234765)
+      <div id="content-container">
+
+<div class="company-header">
+        <div id="content" class="content-override"></div>
+        <h1 class="heading-xlarge">STONETURN UK LIMITED</h1>
+        <p id="company-number">
+            Company number
+            <strong>12234765</strong>
+        </p>
+
+
+        <div class="actions">
+                      <a href="https://follow.company-information.service.gov.uk/company/12234765/confirm-follow?return_to=https://find-and-update.company-information.service.gov.uk/company/12234765" class="govuk-button" id="follow-this-company"
+                              onclick="javascript:_paq.push(['trackEvent', 'FollowCompany', 'FollowCompany']);"
+                      >Follow this company
+                      </a>
+                            <a href="/company/12234765/authorise?return_to=/company/12234765" id="file-for-this-company" class="govuk-button"
+                                    onclick="javascript:_paq.push(['trackEvent', 'FileForCompany', 'FilingHistory']);"
+                            >File for this company
+                            </a>
+      </div>
+</div>
+
+<!-- START govuk-tabs -->
+<div class="govuk-tabs">
+    <ul class="govuk-tabs__list" role="tablist">
+
+ <li class="govuk-tabs__list-item govuk-tabs__list-item--selected" role="presentation">
+         <a class="govuk-tabs__tab" id="company-overview-tab" href="/company/12234765" role="tab" aria-selected=true ><span class="govuk-visually-hidden">Company </span>Overview<span class="govuk-visually-hidden"> for STONETURN UK LIMITED (12234765)</span></a>
+ </li>
+
+ <li class="govuk-tabs__list-item" role="presentation">
+         <a class="govuk-tabs__tab" id="filing-history-tab" href="/company/12234765/filing-history" role="tab" aria-selected=false >Filing history<span class="govuk-visually-hidden"> for STONETURN UK LIMITED (12234765)</span></a>
+ </li>
+
+ <li class="govuk-tabs__list-item" role="presentation">
+         <a class="govuk-tabs__tab" id="people-tab" href="/company/12234765/officers" role="tab" aria-selected=false >People<span class="govuk-visually-hidden"> for STONETURN UK LIMITED (12234765)</span></a>
+ </li>
+
+
+
+
+
+ <li class="govuk-tabs__list-item" role="presentation">
+         <a class="govuk-tabs__tab" id="more-tab" href="/company/12234765/more" role="tab" aria-selected=false >More<span class="govuk-visually-hidden"> for STONETURN UK LIMITED (12234765)</span></a>
+ </li>    </ul>
+    <!-- START govuk-tabs -->
+    <div class="govuk-tabs__panel">
+
+    <dl>
+                  <dt>Registered office address</dt>
+            <dd class="text data">
+Octagon Point, 5 Cheapside, London, England, EC2V 6AA            </dd>
+    </dl>
+
+
+
+    <div class="grid-row">
+            <dl class="column-two-thirds">
+                <dt>Company status</dt>
+                <dd class="text data" id="company-status">
+                    Active
+                </dd>
+            </dl>
+
+    </div>
+
+    <div class="grid-row">
+        <dl class="column-two-thirds">
+            <dt>Company type</dt>
+            <dd class="text data" id="company-type">
+                Private limited Company
+            </dd>
+        </dl>
+
+        <dl class="column-third">
+                <dt id="company-birth-type">Incorporated on</dt>
+                <dd class="data" id="company-creation-date">30 September 2019</dd>
+        </dl>
+    </div>
+
+
+    <div class="grid-row">
+         <div class="column-half">
+
+                    <h2 class="heading-medium"><strong>Accounts</strong></h2>
+
+                    <p>
+Next accounts made up to                            <strong>31 December 2025</strong>
+                            <br>
+                            due by
+                            <strong>30 September 2026</strong>
+                    </p>
+
+                      <p>
+                      Last accounts made up to
+                      <strong>31 December 2024</strong>
+                      </p>
+                <!-- // to be reinstated
+                -->
+         </div>
+
+# UK officers and appointments
+
+    <h2 class="heading-medium" id="company-appointments">
+        <span class="govuk-visually-hidden">Officers:</span> 5 officers / 1 resignation
+    </h2>
+
+    <div class="appointments-list">
+            <div class="appointment-1">
+                    <h2 class="heading-medium">
+                        <span id="officer-name-1">
+                            <a class="govuk-link" href="/officers/0KA--1vKWIXrg0oR0OMAx3Hcjx8/appointments"  onclick="javascript:_paq.push(['trackGoal', 5]);">HUYGENS, Paul David</a>
+                        </span>
+
+                </h2>
+
+
+                <dl>
+                    <dt id="officer-address-field-1">Correspondence address</dt>
+                    <dd class="data" id="officer-address-value-1">
+Octagon Point, 5 Cheapside, London, England, EC2V 6AA                    </dd>
+                </dl>
+
+
+                <div class="grid-row">
+
+                    <dl class="column-quarter">
+                        <dt>Role
+                               <span id="officer-status-tag-1" class="status-tag font-xsmall">Active</span>
+                        </dt>
+                        <dd id="officer-role-1" class="data">
+                            Director
+                        </dd>
+                    </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Date of birth</dt>
+                            <dd id="officer-date-of-birth-1" class="data">
+                                April 1974
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Appointed on</dt>
+                            <dd id="officer-appointed-on-1" class="data">
+                                11 February 2026
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Nationality</dt>
+                            <dd id="officer-nationality-1" class="data">
+                                American
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Country of residence</dt>
+                            <dd id="officer-country-of-residence-1" class="data">
+                                United States
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+                <div class="grid-row">
+                            <dl class="column-quarter">
+                                <dt>Identity verification status</dt>
+                                <dd id="officer-identity-verification-details-appointment-verification-end-on-1" class="data verified-status-data">
+                                    <span class="govuk-visually-hidden">Verified</span>
+                                    <span class="verified-status-icon">
+                                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 64 64">
+                                        <!-- Generator: Adobe Illustrator 29.6.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 9)  -->
+                                            <defs>
+                                                <style>
+                                                .st0 {
+                                                    fill: #006435;
+                                                }
+                                                </style>
+                                            </defs>
+                                            <path class="st0" d="M32,2C15.4,2,2,15.4,2,32s13.4,30,30,30,30-13.4,30-30S48.6,2,32,2ZM25,50h0s0,0,0,0l-14-14.4,7-7.2,7,7.2,21-21.6,7,7.2-28,28.8Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="verified-status-text govuk-!-font-weight-bold govuk-!-margin-left-1">Verification requirements complete</span>
+                                </dd>
+                            </dl>
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+
+
+                <div class="grid-row">
+
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+            </div>
+            <div class="appointment-2">
+                    <h2 class="heading-medium heading-with-border">
+                        <span id="officer-name-2">
+                            <a class="govuk-link" href="/officers/WHv96pKiPRH4mRhfsV8JMwd0a6M/appointments"  onclick="javascript:_paq.push(['trackGoal', 5]);">JR., Jorge Alberto Gross</a>
+                        </span>
+                    </h2>
+
+                </h2>
+
+
+                <dl>
+                    <dt id="officer-address-field-2">Correspondence address</dt>
+                    <dd class="data" id="officer-address-value-2">
+Octagon Point, 5 Cheapside, London, England, EC2V 6AA                    </dd>
+                </dl>
+
+
+                <div class="grid-row">
+
+                    <dl class="column-quarter">
+                        <dt>Role
+                               <span id="officer-status-tag-2" class="status-tag font-xsmall">Active</span>
+                        </dt>
+                        <dd id="officer-role-2" class="data">
+                            Director
+                        </dd>
+                    </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Date of birth</dt>
+                            <dd id="officer-date-of-birth-2" class="data">
+                                March 1979
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Appointed on</dt>
+                            <dd id="officer-appointed-on-2" class="data">
+                                11 February 2026
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Nationality</dt>
+                            <dd id="officer-nationality-2" class="data">
+                                American
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Country of residence</dt>
+                            <dd id="officer-country-of-residence-2" class="data">
+                                United States
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+                <div class="grid-row">
+                            <dl class="column-quarter">
+                                <dt>Identity verification status</dt>
+                                <dd id="officer-identity-verification-details-appointment-verification-end-on-2" class="data verified-status-data">
+                                    <span class="govuk-visually-hidden">Verified</span>
+                                    <span class="verified-status-icon">
+                                        <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 64 64">
+                                        <!-- Generator: Adobe Illustrator 29.6.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 9)  -->
+                                            <defs>
+                                                <style>
+                                                .st0 {
+                                                    fill: #006435;
+                                                }
+                                                </style>
+                                            </defs>
+                                            <path class="st0" d="M32,2C15.4,2,2,15.4,2,32s13.4,30,30,30,30-13.4,30-30S48.6,2,32,2ZM25,50h0s0,0,0,0l-14-14.4,7-7.2,7,7.2,21-21.6,7,7.2-28,28.8Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="verified-status-text govuk-!-font-weight-bold govuk-!-margin-left-1">Verification requirements complete</span>
+                                </dd>
+                            </dl>
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+
+
+                <div class="grid-row">
+
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+            </div>
+            <div class="appointment-3">
+                    <h2 class="heading-medium heading-with-border">
+                        <span id="officer-name-3">
+                            <a class="govuk-link" href="/officers/TAn2Kpuf2YZOgWBwVLhjLzYI8FE/appointments"  onclick="javascript:_paq.push(['trackGoal', 5]);">STERN, David</a>
+                        </span>
+                    </h2>
+
+                </h2>
+
+
+                <dl>
+                    <dt id="officer-address-field-3">Correspondence address</dt>
+                    <dd class="data" id="officer-address-value-3">
+Octagon Point, 5 Cheapside, London, England, EC2V 6AA                    </dd>
+                </dl>
+
+
+                <div class="grid-row">
+
+                    <dl class="column-quarter">
+                        <dt>Role
+                               <span id="officer-status-tag-3" class="status-tag font-xsmall">Active</span>
+                        </dt>
+                        <dd id="officer-role-3" class="data">
+                            Director
+                        </dd>
+                    </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Date of birth</dt>
+                            <dd id="officer-date-of-birth-3" class="data">
+                                April 1960
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Appointed on</dt>
+                            <dd id="officer-appointed-on-3" class="data">
+                                30 September 2019
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Nationality</dt>
+                            <dd id="officer-nationality-3" class="data">
+                                British
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Country of residence</dt>
+                            <dd id="officer-country-of-residence-3" class="data">
+                                United Kingdom
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Identity verification due</dt>
+                            <dd id="officer-identity-verification-details-appointment-verification-statement-due-on-3" class="data">
+                                7 October 2026
+                            </dd>
+                        </dl>
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+
+
+                <div class="grid-row">
+
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+            </div>
+            <div class="appointment-4">
+                    <h2 class="heading-medium heading-with-border">
+                        <span id="officer-name-4">
+                            <a class="govuk-link" href="/officers/J8og-qCLaVSbKJw5F9ucq41k5nc/appointments"  onclick="javascript:_paq.push(['trackGoal', 5]);">WILSON, Brad</a>
+                        </span>
+                    </h2>
+
+                </h2>
+
+
+                <dl>
+                    <dt id="officer-address-field-4">Correspondence address</dt>
+                    <dd class="data" id="officer-address-value-4">
+75 State Street, Suite 1710, Boston, Massachusetts, United States, MA 02109                    </dd>
+                </dl>
+
+
+                <div class="grid-row">
+
+                    <dl class="column-quarter">
+                        <dt>Role
+                               <span id="officer-status-tag-4" class="status-tag font-xsmall">Active</span>
+                        </dt>
+                        <dd id="officer-role-4" class="data">
+                            Director
+                        </dd>
+                    </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Date of birth</dt>
+                            <dd id="officer-date-of-birth-4" class="data">
+                                October 1978
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Appointed on</dt>
+                            <dd id="officer-appointed-on-4" class="data">
+                                1 March 2023
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Nationality</dt>
+                            <dd id="officer-nationality-4" class="data">
+                                American
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Country of residence</dt>
+                            <dd id="officer-country-of-residence-4" class="data">
+                                United States
+                            </dd>
+                        </dl>
+
+
+                </div> 
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Identity verification due</dt>
+                            <dd id="officer-identity-verification-details-appointment-verification-statement-due-on-4" class="data">
+                                7 October 2026
+                            </dd>
+                        </dl>
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+
+
+                <div class="grid-row">
+
+                </div> 
+
+                <div class="grid-row">
+                </div> 
+            </div>
+            <div class="appointment-5">
+                    <h2 class="heading-medium heading-with-border">
+                        <span id="officer-name-5">
+                            <a class="govuk-link" href="/officers/H1q7j197k4fI7ISU3pm5K8zsLE8/appointments"  onclick="javascript:_paq.push(['trackGoal', 5]);">MARTINEZ, Christopher</a>
+                        </span>
+                    </h2>
+
+                </h2>
+
+
+                <dl>
+                    <dt id="officer-address-field-5">Correspondence address</dt>
+                    <dd class="data" id="officer-address-value-5">
+100 Congress Ave, Ste. 2121, Austin, Texas, United States, 78701                    </dd>
+                </dl>
+
+
+                <div class="grid-row">
+
+                    <dl class="column-quarter">
+                        <dt>Role
+                                   <span id="officer-status-tag-5" class="status-tag ceased-tag font-xsmall">Resigned</span>
+                        </dt>
+                        <dd id="officer-role-5" class="data">
+                            Director
+                        </dd>
+                    </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Date of birth</dt>
+                            <dd id="officer-date-of-birth-5" class="data">
+                                January 1966
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Appointed on</dt>
+                            <dd id="officer-appointed-on-5" class="data">
+                                30 September 2019
+                            </dd>
+                        </dl>
+
+                        <dl class="column-quarter">
+                            <dt>Resigned on</dt>
+                            <dd id="officer-resigned-on-5" class="data">
+                                1 March 2023
+                            </dd>
+                        </dl>
+
+                </div> 
+
+
+                <div class="grid-row">
+                        <dl class="column-quarter">
+                            <dt>Nationality</dt>
+                            <dd id="officer-nationality-5" class="data">
+                                American
+
+# Dissolved LLP (OC336526) overview
+ <li class="govuk-tabs__list-item" role="presentation">
+         <a class="govuk-tabs__tab" id="more-tab" href="/company/OC336526/more" role="tab" aria-selected=false >More<span class="govuk-visually-hidden"> for STONETURN U.K., LLP (OC336526)</span></a>
+ </li>    </ul>
+    <!-- START govuk-tabs -->
+    <div class="govuk-tabs__panel">
+
+    <dl>
+                  <dt>Registered office address</dt>
+            <dd class="text data">
+Genesis House, 17 Godliman Street, London, United Kingdom, EC4V 5BD            </dd>
+    </dl>
+
+
+
+    <div class="grid-row">
+            <dl class="column-two-thirds">
+                <dt>Company status</dt>
+                <dd class="text data" id="company-status">
+                    Dissolved
+                </dd>
+            </dl>
+
+                <dl class="column-third">
+                    <dt id="cessation-date-label">Dissolved on</dt>
+                    <dd class="data" id="cessation-date">21 December 2021</dd>
+                </dl>
+    </div>
+
+    <div class="grid-row">
+        <dl class="column-two-thirds">
+            <dt>Company type</dt>
+            <dd class="text data" id="company-type">
+                Limited liability partnership
+            </dd>
+        </dl>
+
+        <dl class="column-third">
+                <dt id="company-birth-type">Incorporated on</dt>
+                <dd class="data" id="company-creation-date">15 April 2008</dd>
+        </dl>
+    </div>
+
+
+    <div class="grid-row">
+         <div class="column-half">
+
+                    <h2 class="heading-medium"><strong>Accounts</strong></h2>
+
+                      <p>
+                      Last accounts made up to
+                      <strong>31 October 2019</strong>
+                      </p>
+                <!-- // to be reinstated
+                -->
+         </div>
+
+
+    </div>
+
+
+# Director appointments summary (David/Brad)
+    </div>
+
+    <div class="appointments">
+        <h2 class="heading-medium" id="personal-appointments">
+                Total number of appointments 2
+        </h2>
+
+            <dl style="margin-bottom: 50px;">
+                <dt id="officer-date-of-birth-field">Date of birth</dt>
+                <dd class="data" id="officer-date-of-birth-value">April 1960</dd>
+            </dl>
+
+        <div class="appointments-list">
+                <div class="appointment-1">
+                    <h2 class="heading-medium heading-with-border" id="company-name-1">
+                        <a href="/company/12234765">STONETURN UK LIMITED (12234765)</a>
+                    </h2>
+                    <div class="grid-row">
+                        <dl class="column-third">
+                            <dt id="company-status-field-1">Company status</dt>
+                            <dd class="data" id="company-status-value-1">
+                                Active
+                            </dd>
+                        </dl>
+                        <dl class="column-two-thirds">
+                            <dt id="correspondence-address-field-1">Correspondence address</dt>
+                            <dd class="data" id="correspondence-address-value-1">Octagon Point, 5 Cheapside, London, England, EC2V 6AA</dd>
+                        </dl>
+                    </div>
+
+
+                    <div class="grid-row">
+
+                        <dl class="column-third">
+                            <dt id="appointment-type-field-1">Role
+                                    <span id="12234765-appointment-status-tag-1" class="status-tag font-xsmall">Active</span>
+                            </dt>
+                            <dd id="appointment-type-value1" class="data">
+                                Director
+                            </dd>
+                        </dl>
+
+                        <dl class="column-third">
+                                    <dt id="appointed-field1">Appointed on</dt>
+                                    <dd id="appointed-value1" class="data">
+                                        30 September 2019
+                                    </dd>
+                        </dl>
+
+
+                    </div> 
+
+
+                    <div class="grid-row">
+
+                            <dl class="column-third">
+                                <dt id="nationality-field1">Nationality</dt>
+                                <dd id="nationality-value1" class="data">
+                                    British
+                                </dd>
+                            </dl>
+
+                            <dl class="column-third">
+                                <dt id="country-of-residence-field-1">Country of residence</dt>
+                                <dd id="country-of-residence-value1" class="data">
+                                    United Kingdom
+                                </dd>
+                            </dl>
+
+
+                    </div> 
+
+                    <div class="grid-row">
+                            <dl class="column-quarter">
+                                <dt>Identity verification due</dt>
+                                <dd id="appointment-identity-verification-details-appointment-verification-statement-due-on-1" class="data">
+                                    7 October 2026
+                                </dd>
+                            </dl>
+                    </div> 
+
+                    <div class="grid-row">
+                    </div> 
+
+                </div>
+                <div class="appointment-2">
+                    <h2 class="heading-medium heading-with-border" id="company-name-2">
+                        <a href="/company/OC336526">STONETURN U.K., LLP (OC336526)</a>
+                    </h2>
+                    <div class="grid-row">
+                        <dl class="column-third">
+                            <dt id="company-status-field-2">Company status</dt>
+                            <dd class="data" id="company-status-value-2">
+                                Dissolved
+                            </dd>
+                        </dl>
+                        <dl class="column-two-thirds">
+                            <dt id="correspondence-address-field-2">Correspondence address</dt>
+                            <dd class="data" id="correspondence-address-value-2">Genesis House, 17 Godliman Street, London, United Kingdom, EC4V 5BD</dd>
+                        </dl>
+                    </div>
+
+
+                    <div class="grid-row">
+
+                        <dl class="column-third">
+                            <dt id="appointment-type-field-2">Role
+                                        <span id="appointment-status-tag-2" class="status-tag ceased-tag font-xsmall">Resigned</span>
+                            </dt>
+                            <dd id="appointment-type-value2" class="data">
+                                LLP Designated Member
+                            </dd>
+                        </dl>
+
+                        <dl class="column-third">
+                                    <dt id="appointed-field2">Appointed on</dt>
+                                    <dd id="appointed-value2" class="data">
+                                        1 November 2010
+                                    </dd>
+                        </dl>
+
+                                <dl class="column-third">
+                                    <dt id="resigned-field-2">Resigned on</dt>
+                                    <dd id="resigned-value-2" class="data">
+                                        30 October 2019
+    </div>
+
+    <div class="appointments">
+        <h2 class="heading-medium" id="personal-appointments">
+                Total number of appointments 1
+        </h2>
+
+            <dl style="margin-bottom: 50px;">
+                <dt id="officer-date-of-birth-field">Date of birth</dt>
+                <dd class="data" id="officer-date-of-birth-value">October 1978</dd>
+            </dl>
+
+        <div class="appointments-list">
+                <div class="appointment-1">
+                    <h2 class="heading-medium heading-with-border" id="company-name-1">
+                        <a href="/company/12234765">STONETURN UK LIMITED (12234765)</a>
+                    </h2>
+                    <div class="grid-row">
+                        <dl class="column-third">
+                            <dt id="company-status-field-1">Company status</dt>
+                            <dd class="data" id="company-status-value-1">
+                                Active
+                            </dd>
+                        </dl>
+                        <dl class="column-two-thirds">
+                            <dt id="correspondence-address-field-1">Correspondence address</dt>
+                            <dd class="data" id="correspondence-address-value-1">75 State Street, Suite 1710, Boston, Massachusetts, United States, MA 02109</dd>
+                        </dl>
+                    </div>
+
+
+                    <div class="grid-row">
+
+                        <dl class="column-third">
+                            <dt id="appointment-type-field-1">Role
+                                    <span id="12234765-appointment-status-tag-1" class="status-tag font-xsmall">Active</span>
+                            </dt>
+                            <dd id="appointment-type-value1" class="data">
+                                Director
+                            </dd>
+                        </dl>
+
+                        <dl class="column-third">
+                                    <dt id="appointed-field1">Appointed on</dt>
+                                    <dd id="appointed-value1" class="data">
+                                        1 March 2023
+                                    </dd>
+                        </dl>
+
+
+                    </div> 
+
+
+                    <div class="grid-row">
+
+                            <dl class="column-third">
+                                <dt id="nationality-field1">Nationality</dt>
+                                <dd id="nationality-value1" class="data">
+                                    American
+                                </dd>
+                            </dl>
+
+                            <dl class="column-third">
+                                <dt id="country-of-residence-field-1">Country of residence</dt>
+                                <dd id="country-of-residence-value1" class="data">
+                                    United States
+                                </dd>
+                            </dl>
+
+
+                    </div> 
+
+                    <div class="grid-row">
+                            <dl class="column-quarter">
+                                <dt>Identity verification due</dt>
+                                <dd id="appointment-identity-verification-details-appointment-verification-statement-due-on-1" class="data">
+                                    7 October 2026
+                                </dd>
+                            </dl>
+                    </div> 
+
+                    <div class="grid-row">
+                    </div> 
+
+                </div>
+
+# Complaint checks (Trustpilot/Sitejabber)
+displayName= StoneTurn Group
+identifyingName= stoneturn.com
+numberOfReviews= 0
+isClaimed= false
+websiteUrl= http://stoneturn.com
+90:<meta name="description" content="Read reviews and complaints of Stoneturn by consumers on Sitejabber. Check for scams, fraud and complaints."/>
+91:<meta name="robots" content="noindex"/>
+98:<meta property="og:description" content="Reviews and complaints of Stoneturn by consumers on Sitejabber. Be the first to write a review of Stoneturn. Check for scams, fraud and complaints."/>
+110:<meta name="twitter:description" content="Reviews and complaints of Stoneturn by consumers on Sitejabber. Be the first to write a review of Stoneturn. Check for scams, fraud and complaints."/>
+528:<div class="h3 mb-0">Be the first to write a review</div>
+855:<script>self.__next_f.push([1,"14:[[\"$\",\"title\",\"0\",{\"children\":\"Stoneturn Reviews - Read Customer Reviews of Stoneturn | Sitejabber\"}],[\"$\",\"meta\",\"1\",{\"name\":\"description\",\"content\":\"Read reviews and complaints of Stoneturn by consumers on Sitejabber. Check for scams, fraud and complaints.\"}],[\"$\",\"meta\",\"2\",{\"name\":\"robots\",\"content\":\"noindex\"}],[\"$\",\"meta\",\"3\",{\"name\":\"fb:app_id\",\"content\":\"108661832535975\"}],[\"$\",\"link\",\"4\",{\"rel\":\"canonical\",\"href\":\"https://www.sitejabber.com/reviews/stoneturn.com\"}],[\"$\",\"meta\",\"5\",{\"name\":\"mobile-web-app-capable\",\"content\":\"yes\"}],[\"$\",\"meta\",\"6\",{\"name\":\"apple-mobile-web-app-title\",\"content\":\"Sitejabber\"}],[\"$\",\"meta\",\"7\",{\"name\":\"apple-mobile-web-app-status-bar-style\",\"content\":\"default\"}],[\"$\",\"meta\",\"8\",{\"property\":\"og:title\",\"content\":\"Stoneturn Reviews\"}],[\"$\",\"meta\",\"9\",{\"property\":\"og:description\",\"content\":\"Reviews and complaints of Stoneturn by consumers on Sitejabber. Be the first to write a review of Stoneturn. Check for scams, fraud and complaints.\"}],[\"$\",\"meta\",\"10\",{\"property\":\"og:url\",\"content\":\"https://www.sitejabber.com/reviews/stoneturn.com\"}],[\"$\",\"meta\",\"11\",{\"property\":\"og:locale\",\"content\":\"en_US\"}],[\"$\",\"meta\",\"12\",{\"property\":\"og:image:height\",\"content\":\"630\"}],[\"$\",\"meta\",\"13\",{\"property\":\"og:image\",\"content\":\"https://api.sitejabber.com/v2/businesses/stoneturn.com/review-page-logo\"}],[\"$\",\"meta\",\"14\",{\"property\":\"og:image:type\",\"content\":\"image/jpg\"}],[\"$\",\"meta\",\"15\",{\"property\":\"og:image:width\",\"content\":\"1200\"}],[\"$\",\"meta\",\"16\",{\"property\":\"og:type\",\"content\":\"website\"}],[\"$\",\"meta\",\"17\",{\"name\":\"twitter:card\",\"content\":\"summary_large_image\"}],[\"$\",\"meta\",\"18\",{\"name\":\"twitter:site\",\"content\":\"@sitejabber\"}],[\"$\",\"meta\",\"19\",{\"name\":\"twitter:creator\",\"content\":\"@sitejabber\"}],[\"$\",\"meta\",\"20\",{\"name\":\"twitter:title\",\"content\":\"Stoneturn Reviews\"}],[\"$\",\"meta\",\"21\",{\"name\":\"twitter:description\",\"content\":\"Reviews and complaints of Stoneturn by consumers on Sitejabber. Be the first to write a review of Stoneturn. Check for scams, fraud and complaints.\"}],[\"$\",\"meta\",\"22\",{\"name\":\"twitter:image\",\"content\":\"https://api.sitejabber.com/v2/businesses/stoneturn.com/review-page-logo\"}]]\n"])</script>
+856:<script>self.__next_f.push([1,"6:[[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"http://schema.org\\\",\\\"@type\\\":\\\"BreadcrumbList\\\",\\\"itemListElement\\\":[{\\\"@type\\\":\\\"ListItem\\\",\\\"position\\\":1,\\\"item\\\":{\\\"@id\\\":\\\"https://www.sitejabber.com/https://www.sitejabber.com/reviews/stoneturn.com\\\",\\\"name\\\":\\\"Stoneturn\\\"}}]}\"},\"type\":\"application/ld+json\"}],[\"$\",\"script\",null,{\"dangerouslySetInnerHTML\":{\"__html\":\"{\\\"@context\\\":\\\"http://schema.org\\\",\\\"@type\\\":\\\"Organization\\\",\\\"name\\\":\\\"Stoneturn\\\",\\\"@id\\\":\\\"https://www.sitejabber.com/reviews/stoneturn.com\\\",\\\"url\\\":\\\"http://stoneturn.com\\\",\\\"image\\\":{\\\"@type\\\":\\\"ImageObject\\\",\\\"url\\\":\\\"https://static.sitejabber.com/img/websites/s/sto/stoneturn.com-desktop%402x.1727612858.jpg\\\"}}\"},\"type\":\"application/ld+json\"}],[\"$\",\"div\",null,{\"className\":\"block-main-header\"}],[\"$\",\"header\",null,{\"className\":\"sticky inset-x-0 top-0 z-30 flex transform flex-col border-b border-b-[#d8dae1] bg-white lg:min-h-[90px]\",\"children\":[\"$\",\"div\",null,{\"className\":\"relative\",\"children\":[[\"$\",\"div\",null,{\"className\":\"container super-wide hide-when-sticky relative flex max-w-[1440px] flex-col px-4 lg:flex-row lg:items-center lg:gap-4 lg:py-5\",\"children\":[[\"$\",\"div\",null,{\"className\":\"flex min-h-[72px] flex-1 items-center gap-4 lg:h-auto lg:min-h-max\",\"children\":[[\"$\",\"$L16\",null,{\"className\":\"anchor cursor-pointer flex w-full max-w-[168px] lg:max-w-[190px]\",\"href\":\"/\",\"passHref\":true,\"shallow\":true,\"children\":[\"$\",\"$L17\",null,{\"src\":\"https://static.sitejabber.com/imgs/branding/logo.svg\",\"width\":\"210\",\"height\":\"40\",\"alt\":\"logo\",\"ref\":\"$undefined\",\"className\":\"h-auto w-full\"}]}],[\"$\",\"div\",null,{\"className\":\"hidden max-w-[310px] flex-1 items-center lg:flex\",\"children\":[\"$\",\"$f\",null,{\"fallback\":[\"$\",\"div\",null,{\"className\":\"animate-pulse bg-[#E9F0FF] relative z-20 h-12 rounded-[800px] lg:max-w-[310px]\"}],\"children\":[\"$\",\"$L18\",null,{}]}]}],[\"$\",\"div\",null,{\"className\":\"hidden items-center gap-4 2xl:flex\",\"children\":[[\"$\",\"$L19\",null,{}],[\"$\",\"$L16\",null,{\"className\":\"anchor cursor-pointer font-medium text-sub-main transition duration-200 tx-bd-3 hover:text-accent\",\"href\":\"/resources\",\"passHref\":true,\"shallow\":true,\"children\":\"Resources\"}],[\"$\",\"$L1a\",null,{}]]}]]}],[\"$\",\"hr\",null,{\"className\":\"border-[#EBEDF0] relative z-[30] -mx-4 lg:hidden\"}],[\"$\",\"div\",null,{\"className\":\"flex shrink-0 gap-4\",\"children\":[\"$\",\"div\",null,{\"className\":\"flex flex-1 items-center gap-4 lg:ml-auto lg:pr-[50px] 2xl:pr-0\",\"children\":[\"$\",\"$L1b\",null,{\"showReviewLink\":false,\"data\":{\"id\":483374637,\"name\":\"Stoneturn\",\"title\":\"\",\"description\":null,\"ai_summary\":null,\"subindustry\":null,\"address\":\"http://stoneturn.com\",\"editable\":true,\"display_address\":\"stoneturn.com\",\"num_products\":0,\"history\":null,\"founded\":null,\"logos\":{\"default\":\"https://static.sitejabber.com/img/websites/s/sto/stoneturn.com-desktop%402x.1727612858.jpg\"},\"logo_meta\":null,\"other_platforms_ranks\":[],\"average_ratings\":{\"rating\":0,\"instant_feedback\":0},\"rating_methods\":[{\"method\":\"unsolicited\",\"number\":0,\"average\":0},{\"method\":\"unsolicited_verified_purchase\",\"number\":0,\"average\":0},{\"method\":\"solicited_verified_purchase\",\"number\":0,\"average\":0}],\"reviews_distribution\":{\"negative\":0,\"neutral\":0,\"positive\":0},\"review_numbers\":{\"reviews\":0,\"instant_feedback\":0,\"sj\":0,\"short\":0},\"views_number\":1,\"positive_reviews_number\":0,\"ratings\":[],\"urls\":{\"wikipedia\":null,\"facebook\":null,\"twitter\":null,\"linkedin\":null,\"youtube\":null,\"instagram\":null,\"tiktok\":null,\"pinterest\":null,\"crunchbase\":null},\"sj_score\":1.5,\"confidence_score\":-8.5,\"num_ratings\":0,\"num_questions\":0,\"locations\":[],\"contacts\":[],\"popular_review_terms\":[],\"response_time\":null,\"url_accreditation\":null,\"categories\":[],\"is_fashion_category\":false,\"bookmark\":null,\"attributes\":[],\"warning_type\":null,\"warning_date_issued\":null,\"call_to_action\":null,\"hero_images\":false,\"is_closed\":false,\"forced_index\":null,\"forced_noindex\":null,\"seo_index\":false,\"admin_seo_index\":null,\"is_locked\":false,\"is_removed\":false,\"breadcrumbs\":[],\"is_claimable\":true,\"is_prohibited\":false,\"is_review_solicitor\":false,\"features\":{\"add_video_prompt\":\"Please leave a video testimonial so we can share your experience with others. If selected, your video will be published on our YouTube channel!\",\"add_video_image\":\"video_testimonials--positive\",\"enable_video_testimonials_popup\":false,\"youtube_ideas\":[],\"order_id\":false,\"business_logo\":false,\"call_to_action_button\":null,\"business_highlights\":null,\"complete_ad_removal\":false,\"video_testimonials\":false,\"featured_video\":null,\"featured_photo\":null,\"skyscraper\":null,\"promo_code\":null,\"has_paid_plan\":false,\"product_reviews\":false,\"product_showcase\":false,\"instant_feedback_ratings\":false},\"foundInTopLists\":{\"customerChoice\":false,\"sitejabber\":false},\"has_owner\":false,\"is_admin\":\"$undefined\",\"reviewsDisabled\":false,\"highlights\":{},\"media\":{\"counts\":{\"all\":0,\"video\":0,\"photo\":0},\"data\":{\"all\":[[]],\"video\":[[]],\"photo\":[[]]},\"domain\":\"stoneturn.com\",\"mode\":\"all\",\"page\":1},\"questions\":{\"data\":[[]],\"stats\":{\"total_answered\":0,\"answered_last_day\":0},\"popular_questions\":[\"How long does shipping take?\",\"What is the return policy?\",\"Where is the company located?\"],\"meta\":{\"pagination\":{\"count\":0,\"perPage\":10,\"page\":1}}},\"reviews\":{\"data\":{\"reviews\":[],\"topics\":[],\"ratings\":[{\"value\":5,\"total\":0},{\"value\":4,\"total\":0},{\"value\":3,\"total\":0},{\"value\":2,\"total\":0},{\"value\":1,\"total\":0}]},\"meta\":{\"pagination\":{\"count\":0,\"perPage\":\"20\",\"page\":\"1\",\"notrecommendedcount\":0,\"allcount\":0},\"recommended\":false}},\"similar\":null,\"trends\":[{\"year\":\"2023\",\"reviews_number\":0,\"average_rating\":0},{\"year\":\"2024\",\"reviews_number\":0,\"average_rating\":0},{\"year\":\"2025\",\"reviews_number\":0,\"average_rating\":0},{\"year\":\"2026\",\"reviews_number\":0,\"average_rating\":0}],\"currentuser\":\"$undefined\",\"needReviewsPagination\":true,\"reviewsmeta\":{\"not_recommended\":0,\"hidden\":0},\"ads\":{\"show_ads\":false,\"show_sj_ads\":false,\"show_sj_modal_ad\":false},\"page\":1,\"testParams\":{\"ads\":{\"show\":{}}}}}]}]}],\"$L35\"]}],\"$L36\"]}]}],\"$L37\",\"$L38\"]\n"])</script>
+
+# Reddit API access limitation
+<!doctype html>
+     <html>
+  <head>
+    <title>Blocked</title>
+    <style>
+      body {
+          font: small verdana, arial, helvetica, sans-serif;
+          width: 600px;
+          margin: 0 auto;
+      }
+
+      h1 {
+          height: 40px;
+          background: transparent url(//www.redditstatic.com/reddit.com.header.png) no-repeat scroll top right;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>whoa there, pardner!</h1>
+
+<p>Your request has been blocked due to a network policy.</p>
+
+<p>Try logging in or creating an account <a href=https://www.reddit.com/login/>here</a> to get back to browsing.</p>
+
+<p>If you're running a script or application, please register or sign in with your developer credentials <a href=https://www.reddit.com/wiki/api/>here</a>. Additionally make sure your User-Agent is not empty and is something unique and descriptive and try again. if you're supplying an alternate User-Agent string,
+try changing back to default as that can sometimes result in a block.</p>
+
+<p>You can read Reddit's Terms of Service <a href=https://www.reddit.com/wiki/api/>here</a>.</p>
+
+<p>If you think that we've incorrectly blocked you or you would like to discuss

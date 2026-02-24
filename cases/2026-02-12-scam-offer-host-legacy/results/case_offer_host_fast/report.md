@@ -1,0 +1,293 @@
+# Scam Investigation Report
+
+Generated (UTC): 2026-02-12T09:57:22.693193+00:00
+
+## Scope
+- https://a.horstai.org/?_lp=1
+- https://horstai.org/
+
+## Crawl Summary
+- Pages crawled: 20
+- Internal URLs discovered: 167
+- External URLs discovered: 60
+- Status distribution: 200=12, 404=7, 410=1
+
+## Top Internal URLs
+- https://a.horstai.org/
+- https://a.horstai.org/?_lp=1
+- https://a.horstai.org/robots.txt
+- https://a.horstai.org/sitemap.xml
+- https://horstai.org/
+- https://horstai.org/10
+- https://horstai.org/11
+- https://horstai.org/2025
+- https://horstai.org/2025/
+- https://horstai.org/2025/page/2/
+- https://horstai.org/4.0.1
+- https://horstai.org/?p=1694
+- https://horstai.org/?p=1799
+- https://horstai.org/?p=1823
+- https://horstai.org/?p=321
+- https://horstai.org/about
+- https://horstai.org/about/
+- https://horstai.org/articles
+- https://horstai.org/author
+- https://horstai.org/author/horstai_org/
+- https://horstai.org/author/horstai_org/feed/
+- https://horstai.org/author/horstai_org/page/2/
+- https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this
+- https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this/
+- https://horstai.org/banks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this/feed/
+- https://horstai.org/button
+- https://horstai.org/category
+- https://horstai.org/category/articles/
+- https://horstai.org/category/articles/feed/
+- https://horstai.org/category/articles/page/2/
+- https://horstai.org/cdn-cgi/l/email-protection
+- https://horstai.org/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js
+- https://horstai.org/cdn-cgi/styles/cf.errors.css
+- https://horstai.org/comments/feed/
+- https://horstai.org/contact
+- https://horstai.org/contact/
+- https://horstai.org/cookie-policy
+- https://horstai.org/cookie-policy/
+- https://horstai.org/cookie-policy/%5C
+- https://horstai.org/cookie-policy/\
+- https://horstai.org/div
+- https://horstai.org/feed/
+- https://horstai.org/feed/atom/
+- https://horstai.org/from-idea-to-first-customer-steps-to-launch-your-own-startup/
+- https://horstai.org/gallery/
+- https://horstai.org/grid-2-columns/
+- https://horstai.org/grid-3-columns/
+- https://horstai.org/grid-with-sidebar/
+- https://horstai.org/hidden-unemployment-in-europe-which-countries-face-the-greatest-labour-market-slack/
+- https://horstai.org/horstai.org
+- https://horstai.org/horstai.org/cookie-policy
+- https://horstai.org/horstai.org/wp-admin/admin-ajax.php
+- https://horstai.org/horstai.org/wp-content/plugins/cookie-law-info/lite/frontend/images
+- https://horstai.org/horstai.org/wp-includes/js/wp-emoji-loader.min.js
+- https://horstai.org/horstai.org/wp-includes/js/wp-emoji-release.min.js
+- https://horstai.org/horstai_org
+- https://horstai.org/how-digital-tools-help-balance-work-and-personal-development/
+- https://horstai.org/how-spain-outsmarted-us-tariffs-without-escalating-the-conflict/
+- https://horstai.org/how-startups-use-artificial-intelligence-to-accelerate-business-growth/
+- https://horstai.org/image.jpeg
+- https://horstai.org/images
+- https://horstai.org/index.js
+- https://horstai.org/innovative-time-management-methods-for-an-active-and-balanced-life/
+- https://horstai.org/js
+- https://horstai.org/legal-notice/
+- https://horstai.org/life-lessons-from-entrepreneurs-who-started-without-investments/
+- https://horstai.org/logo-1.png
+- https://horstai.org/no-image.jpg
+- https://horstai.org/nvidias-2-billion-deal-could-change-ai-forever-heres-whats-really-happening/
+- https://horstai.org/page-full-width/
+- https://horstai.org/portfolio-2-columns/
+- https://horstai.org/portfolio-3-columns/
+- https://horstai.org/portfolio-with-sidebar/
+- https://horstai.org/privacy-policy/
+- https://horstai.org/richard-branson-the-rebel-entrepreneur-who-changed-global-business/
+- https://horstai.org/robots.txt
+- https://horstai.org/s.w.org/images/core/emoji/17.0.2/72x72
+- https://horstai.org/s.w.org/images/core/emoji/17.0.2/svg
+- https://horstai.org/schema.org
+- https://horstai.org/search
+
+## External Infrastructure
+- https://developers.cloudflare.com/fundamentals/setup/account/create-account/
+- https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/
+- https://fonts.googleapis.com/
+- https://fonts.googleapis.com/css?display=swap&family=Oswald%3A400&ver=6.9.1
+- https://fonts.googleapis.com/css?display=swap&family=Roboto%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic
+- https://fonts.googleapis.com/css?display=swap&family=Roboto+Slab%3A100%2C100italic%2C200%2C200italic%2C300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%2C900%2C900italic
+- https://fonts.googleapis.com/css?display=swap&family=Titillium+Web%3A300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C700%2C700italic%2C800%2C800italic%7CSource+Sans+Pro%3A300%2C300italic%2C400%2C400italic%2C500%2C500italic%2C600%2C600italic%2C700%2C700italic%2C800%2C800italic%26subset%3Dlatin%2Ccyrillic%2Ccyrillic-ext%2Cgreek%2Cgreek-ext%2Clatin-ext&ver=8.6.0
+- https://fonts.gstatic.com/
+- https://gmpg.org/xfn/11
+- https://s.gravatar.com/
+- https://s.w.org/images/core/emoji/17.0.2/72x72/
+- https://s.w.org/images/core/emoji/17.0.2/svg/
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+About+-+https%3A%2F%2Fhorstai.org%2Fabout%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Banks+in+Shock+This+Morning%3A+They+Wanted+to+Keep+This+a+Secret%21+Only+2%25+Know+This+-+https%3A%2F%2Fhorstai.org%2Fbanks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Contact+-+https%3A%2F%2Fhorstai.org%2Fcontact%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Cookie+Policy+-+https%3A%2F%2Fhorstai.org%2Fcookie-policy%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+From+Idea+to+First+Customer%3A+Steps+to+Launch+Your+Own+Startup+-+https%3A%2F%2Fhorstai.org%2Ffrom-idea-to-first-customer-steps-to-launch-your-own-startup%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+How+Digital+Tools+Help+Balance+Work+and+Personal+Development+-+https%3A%2F%2Fhorstai.org%2Fhow-digital-tools-help-balance-work-and-personal-development%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+How+Spain+Outsmarted+US+Tariffs+Without+Escalating+the+Conflict+-+https%3A%2F%2Fhorstai.org%2Fhow-spain-outsmarted-us-tariffs-without-escalating-the-conflict%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Innovative+Time+Management+Methods+for+an+Active+and+Balanced+Life+-+https%3A%2F%2Fhorstai.org%2Finnovative-time-management-methods-for-an-active-and-balanced-life%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Life+Lessons+from+Entrepreneurs+Who+Started+Without+Investments+-+https%3A%2F%2Fhorstai.org%2Flife-lessons-from-entrepreneurs-who-started-without-investments%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+NVIDIA%E2%80%99s+%242+Billion+Deal+Could+Change+AI+Forever+%E2%80%94+Here%E2%80%99s+What%E2%80%99s+Really+Happening+-+https%3A%2F%2Fhorstai.org%2Fnvidias-2-billion-deal-could-change-ai-forever-heres-whats-really-happening%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Richard+Branson%3A+The+Rebel+Entrepreneur+Who+Changed+Global+Business+-+https%3A%2F%2Fhorstai.org%2Frichard-branson-the-rebel-entrepreneur-who-changed-global-business%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Secrets+to+Successfully+Scaling+Startups+Without+Losing+Company+Culture+-+https%3A%2F%2Fhorstai.org%2Fsecrets-to-successfully-scaling-startups-without-losing-company-culture%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+Technologies+That+Are+Changing+the+Way+We+Work+and+Relax+-+https%3A%2F%2Fhorstai.org%2Ftechnologies-that-are-changing-the-way-we-work-and-relax%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+The+EU+and+U.S.+Economies+in+2026%3A+Strategic+Rivalry+in+a+Fragmented+Global+Order+-+https%3A%2F%2Fhorstai.org%2Fthe-eu-and-u-s-economies-in-2026-strategic-rivalry-in-a-fragmented-global-order%2F
+- https://twitter.com/intent/tweet?text=Check+out+this+article%3A+The+Future+of+Fintech%3A+How+New+Solutions+Are+Transforming+Business+Processes+-+https%3A%2F%2Fhorstai.org%2Fthe-future-of-fintech-how-new-solutions-are-transforming-business-processes%2F
+- https://www.cloudflare.com/5xx-error-landing
+- https://www.cloudflare.com/sign-up
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fabout%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fbanks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fcontact%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fcookie-policy%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Ffrom-idea-to-first-customer-steps-to-launch-your-own-startup%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fhow-digital-tools-help-balance-work-and-personal-development%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fhow-spain-outsmarted-us-tariffs-without-escalating-the-conflict%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Finnovative-time-management-methods-for-an-active-and-balanced-life%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Flife-lessons-from-entrepreneurs-who-started-without-investments%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fnvidias-2-billion-deal-could-change-ai-forever-heres-whats-really-happening%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Frichard-branson-the-rebel-entrepreneur-who-changed-global-business%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fsecrets-to-successfully-scaling-startups-without-losing-company-culture%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Ftechnologies-that-are-changing-the-way-we-work-and-relax%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fthe-eu-and-u-s-economies-in-2026-strategic-rivalry-in-a-fragmented-global-order%2F
+- https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhorstai.org%2Fthe-future-of-fintech-how-new-solutions-are-transforming-business-processes%2F
+- https://www.google-analytics.com/
+- https://www.pinterest.com/pin/create/button/?description=About&url=https%3A%2F%2Fhorstai.org%2Fabout%2F
+- https://www.pinterest.com/pin/create/button/?description=Banks+in+Shock+This+Morning%3A+They+Wanted+to+Keep+This+a+Secret%21+Only+2%25+Know+This&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage.jpeg&url=https%3A%2F%2Fhorstai.org%2Fbanks-in-shock-this-morning-they-wanted-to-keep-this-a-secret-only-2-know-this%2F
+- https://www.pinterest.com/pin/create/button/?description=Contact&url=https%3A%2F%2Fhorstai.org%2Fcontact%2F
+- https://www.pinterest.com/pin/create/button/?description=Cookie+Policy&url=https%3A%2F%2Fhorstai.org%2Fcookie-policy%2F
+- https://www.pinterest.com/pin/create/button/?description=From+Idea+to+First+Customer%3A+Steps+to+Launch+Your+Own+Startup&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F4.jpg&url=https%3A%2F%2Fhorstai.org%2Ffrom-idea-to-first-customer-steps-to-launch-your-own-startup%2F
+- https://www.pinterest.com/pin/create/button/?description=How+Digital+Tools+Help+Balance+Work+and+Personal+Development&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F10.jpg&url=https%3A%2F%2Fhorstai.org%2Fhow-digital-tools-help-balance-work-and-personal-development%2F
+- https://www.pinterest.com/pin/create/button/?description=How+Spain+Outsmarted+US+Tariffs+Without+Escalating+the+Conflict&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F11%2FScreenshot_1.png&url=https%3A%2F%2Fhorstai.org%2Fhow-spain-outsmarted-us-tariffs-without-escalating-the-conflict%2F
+- https://www.pinterest.com/pin/create/button/?description=Innovative+Time+Management+Methods+for+an+Active+and+Balanced+Life&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F8.jpg&url=https%3A%2F%2Fhorstai.org%2Finnovative-time-management-methods-for-an-active-and-balanced-life%2F
+- https://www.pinterest.com/pin/create/button/?description=Life+Lessons+from+Entrepreneurs+Who+Started+Without+Investments&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F6.jpg&url=https%3A%2F%2Fhorstai.org%2Flife-lessons-from-entrepreneurs-who-started-without-investments%2F
+- https://www.pinterest.com/pin/create/button/?description=NVIDIA%E2%80%99s+%242+Billion+Deal+Could+Change+AI+Forever+%E2%80%94+Here%E2%80%99s+What%E2%80%99s+Really+Happening&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F11%2Fimage.webp&url=https%3A%2F%2Fhorstai.org%2Fnvidias-2-billion-deal-could-change-ai-forever-heres-whats-really-happening%2F
+- https://www.pinterest.com/pin/create/button/?description=Richard+Branson%3A+The+Rebel+Entrepreneur+Who+Changed+Global+Business&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F12%2Fimage.jpeg&url=https%3A%2F%2Fhorstai.org%2Frichard-branson-the-rebel-entrepreneur-who-changed-global-business%2F
+- https://www.pinterest.com/pin/create/button/?description=Secrets+to+Successfully+Scaling+Startups+Without+Losing+Company+Culture&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F9.jpg&url=https%3A%2F%2Fhorstai.org%2Fsecrets-to-successfully-scaling-startups-without-losing-company-culture%2F
+- https://www.pinterest.com/pin/create/button/?description=Technologies+That+Are+Changing+the+Way+We+Work+and+Relax&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F5.jpg&url=https%3A%2F%2Fhorstai.org%2Ftechnologies-that-are-changing-the-way-we-work-and-relax%2F
+- https://www.pinterest.com/pin/create/button/?description=The+EU+and+U.S.+Economies+in+2026%3A+Strategic+Rivalry+in+a+Fragmented+Global+Order&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2026%2F01%2Fimg4.webp&url=https%3A%2F%2Fhorstai.org%2Fthe-eu-and-u-s-economies-in-2026-strategic-rivalry-in-a-fragmented-global-order%2F
+- https://www.pinterest.com/pin/create/button/?description=The+Future+of+Fintech%3A+How+New+Solutions+Are+Transforming+Business+Processes&media=https%3A%2F%2Fhorstai.org%2Fwp-content%2Fuploads%2F2025%2F10%2F7.jpg&url=https%3A%2F%2Fhorstai.org%2Fthe-future-of-fintech-how-new-solutions-are-transforming-business-processes%2F
+
+## Variant Probe
+## Infrastructure Correlation
+- Shared IP clusters: 4
+- 104.21.11.38: a.horstai.org, horstai.org
+- 172.67.165.32: a.horstai.org, horstai.org
+- 2606:4700:3035::6815:b26: a.horstai.org, horstai.org
+- 2606:4700:3037::ac43:a520: a.horstai.org, horstai.org
+- Shared certificate clusters: 1
+- c8f692eb57f2b3eb68de795e9adf23436a9a328d332c129b81d8cff0ed8e1d92: a.horstai.org, horstai.org
+- Certificate SAN domains observed: 174
+- *.clients.google.com
+- *.docs.google.com
+- *.drive.google.com
+- *.facebook.com
+- *.facebook.net
+- *.fbcdn.net
+- *.fbsbx.com
+- *.fps.goog
+- *.gdata.youtube.com
+- *.gmpg.org
+- *.google-analytics.com
+- *.googleapis.com
+- *.gravatar.com
+- *.gstatic.com
+- *.horstai.org
+- *.m.facebook.com
+- *.messenger.com
+- *.metric.gstatic.com
+- *.photos.google.com
+- *.pinimg.com
+- *.pinterest.at
+- *.pinterest.be
+- *.pinterest.ca
+- *.pinterest.ch
+- *.pinterest.cl
+- *.pinterest.co
+- *.pinterest.co.at
+- *.pinterest.co.in
+- *.pinterest.co.kr
+- *.pinterest.co.nz
+- *.pinterest.co.uk
+- *.pinterest.com
+- *.pinterest.com.au
+- *.pinterest.com.bo
+- *.pinterest.com.ec
+- *.pinterest.com.mx
+- *.pinterest.com.pe
+- *.pinterest.com.py
+- *.pinterest.com.uy
+- *.pinterest.com.vn
+- *.pinterest.de
+- *.pinterest.dk
+- *.pinterest.ec
+- *.pinterest.engineering
+- *.pinterest.es
+- *.pinterest.fr
+- *.pinterest.hu
+- *.pinterest.id
+- *.pinterest.ie
+- *.pinterest.in
+- *.pinterest.info
+- *.pinterest.it
+- *.pinterest.jp
+- *.pinterest.kr
+- *.pinterest.mx
+- *.pinterest.nl
+- *.pinterest.nz
+- *.pinterest.pe
+- *.pinterest.ph
+- *.pinterest.pt
+- *.pinterest.se
+- *.pinterest.th
+- *.pinterest.tw
+- *.pinterest.uk
+- *.pinterest.vn
+- *.pinterestmail.com
+- *.testing.pinterest.com
+- *.twitter.com
+- *.twitterintegration.com
+- *.upload.google.com
+- *.upload.youtube.com
+- *.x.com
+- *.xx.fbcdn.net
+- *.xy.fbcdn.net
+- *.xz.fbcdn.net
+- *.youtube-3rd-party.com
+- 0.w.org
+- 1.w.org
+- 2.w.org
+- analytics.app-measurement.com
+- app-analytics-services-att.com
+- app-analytics-services.com
+- app-measurement.com
+- att.app-measurement.com
+- bg-call-donation-alpha.goog
+- bg-call-donation-canary.goog
+- bg-call-donation-dev.goog
+- bg-call-donation.goog
+- bot-api.developers.cloudflare.com
+- developers.cloudflare.com
+- downloads.w.org
+- facebook.com
+- fps.goog
+- gmpg.org
+- google-analytics.com
+- googleoptimize.com
+- googletagmanager.com
+- gravatar.com
+- gstatic.com
+- horstai.org
+- messenger.com
+- pin.it
+- pinimg.com
+- pinterest.at
+- pinterest.be
+- pinterest.ca
+- pinterest.ch
+- pinterest.cl
+- pinterest.co
+- pinterest.co.at
+- pinterest.co.in
+- pinterest.co.kr
+- pinterest.co.nz
+- pinterest.co.uk
+- pinterest.com
+- pinterest.com.au
+- pinterest.com.bo
+- pinterest.com.ec
+- pinterest.com.mx
+- pinterest.com.pe
+
+## Suggested Next Steps
+- Submit key domains and URLs to phishing blocklists and browser safe-browsing feeds.
+- Correlate shared IPs and certificate SAN domains with passive DNS / threat intel sources.
+- Preserve full HTTP captures and screenshots for reporting to ad platform abuse channels.

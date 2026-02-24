@@ -1,0 +1,40 @@
+
+; <<>> DiG 9.10.6 <<>> info.clianewsweekly.info +noall +answer +authority +comments
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 3123
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; AUTHORITY SECTION:
+info.			900	IN	SOA	a0.info.afilias-nst.info. hostmaster.donuts.email. 1770891388 7200 900 1209600 3600
+
+---
+
+; <<>> DiG 9.10.6 <<>> info.freeoffersignup.info +noall +answer +authority +comments
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 25212
+;; flags: qr rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+;; AUTHORITY SECTION:
+info.			900	IN	SOA	a0.info.afilias-nst.info. hostmaster.donuts.email. 1770891388 7200 900 1209600 3600
+
+---
+
+; <<>> DiG 9.10.6 <<>> a.horstai.org +noall +answer +authority +comments
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 12196
+;; flags: qr rd ra; QUERY: 1, ANSWER: 2, AUTHORITY: 0, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 4096
+; OPT=15: 00 03 ("..")
+;; ANSWER SECTION:
+a.horstai.org.		30	IN	A	172.67.165.32
+a.horstai.org.		30	IN	A	104.21.11.38
+

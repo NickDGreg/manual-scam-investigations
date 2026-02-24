@@ -1,0 +1,12 @@
+HTTP/2 410 
+date: Thu, 12 Feb 2026 12:57:40 GMT
+content-length: 0
+server: cloudflare
+cache-control: no-cache, no-store, must-revalidate
+expires: Thu, 12 Feb 2026 15:05:04 GMT
+cf-cache-status: DYNAMIC
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=erHns7LYZ5jKnxBk5LorS%2BkdWJCkm9AvZp29WNiImltYS7x0gAJgPAND9wV2XTF4wSOu624bByZp8B8JgCYXKnvuflzaOjpvVBOIGUTLmiD7qn%2Fz%2FUlXL94%3D"}]}
+cf-ray: 9ccc40c9ac754f9a-ZRH
+alt-svc: h3=":443"; ma=86400
+
